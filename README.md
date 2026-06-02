@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi there, I'm Daniel J 👋
+# Hi there, I'm Keba Daniel J 👋
 
-### AI & Data Science Engineer · Patent-Pending Innovator · Builder
+### AI & Data Science Engineer · Patent-Pending Innovator · Builder · Freelancer 
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Kebadan-2704&color=70a5fd&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/Kebadan-2704)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-keba--daniel--j-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/keba-daniel-j)
@@ -22,7 +22,7 @@
 ```python
 class DanielJ:
     def __init__(self):
-        self.name             = "Daniel J"
+        self.name             = "Keba Daniel J"
         self.username         = "Kebadan-2704"
         self.location         = "Coimbatore, Tamil Nadu 🇮🇳"
         self.degree           = "B.Tech AI & Data Science (2026)"
@@ -109,7 +109,7 @@ print(me.motto())
 ## 💼 Work Experience
 
 <details>
-<summary><b>🌱 Bhumisoil — Data Scientist Intern &nbsp;|&nbsp; Sep 2025 – Present &nbsp;|&nbsp; Remote 🌐</b></summary>
+<summary><b>🌱 Bhumisoil — Data Scientist Intern &nbsp;|&nbsp; Sep 2025 – Dec 2025 &nbsp;|&nbsp; Remote 🌐</b></summary>
 <br/>
 
 > `Python` &nbsp; `Scikit-learn` &nbsp; `Pandas` &nbsp; `Machine Learning` &nbsp; `Agri-Tech`
