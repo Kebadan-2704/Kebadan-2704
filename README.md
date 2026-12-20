@@ -51,17 +51,6 @@ class KebaDanielJ:
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🧭 Core Engineering Pillars
-
-| Domain | What I Architect & Ship | Core Stack |
-|:--|:--|:--|
-| **Applied AI & R&D** | Signal decoding, computer vision, recommendation engines, LLM & agent workflows | `Python` `TensorFlow` `Scikit-learn` `XGBoost` `OpenCV` `MLflow` |
-| **Full-Stack & Mobile** | Production rental/SaaS platforms, interactive 3D web apps, Android & Flutter apps | `TypeScript` `React` `Next.js` `Node.js` `FastAPI` `Kotlin` `Flutter` |
-| **Embedded & IoT** | Multi-sensor wearables, gait & industrial hazard telemetry, smart thermal control | `ESP32` `ESP32-C3` `ESP8266` `Firebase` `TinyML` `FPGA Labs` |
-| **Product & Client Delivery** | Commercial web builds, workflow automation, SEO/performance optimization, UI systems | `PostgreSQL` `Supabase` `Prisma` `Vercel` `Cloudflare` `Docker` |
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
 ## 💼 Experience
 
 <details open>
@@ -132,8 +121,8 @@ class KebaDanielJ:
 |:--|:--|:--|
 | **🧠 EMG-to-Speech Hybrid Decoder**<br/><sub>`Python` · `1D-CNN` · `Transformer` · `Federated Learning` · `DP` · `Streamlit` · `TTS`</sub> | Entropy-regularized self-calibrating pipeline decoding facial EMG time-series signals into live text-to-speech with privacy-preserving training concepts | **R&D Prototype** |
 | **🌡️ Smart Agro Dual-Mode Cooling**<br/><sub>`Python` · `ESP8266` · `ML` · `Peltier` · `Solar-Battery` · `Cloud IoT`</sub> | Predictive spoilage monitoring paired with dual-mode thermoelectric cooling and hybrid solar-battery power; reported/targeted **~35% spoilage reduction** | **Patent Pending**<br/><sub>2025</sub> |
-| **🛡️ SentinelX — Industrial Wearable**<br/><sub>`ESP32-C3` · `Grove Gas` · `MAX30102` · `ADXL345` · `OLED` · `Firebase`</sub> | Multi-modal worker safety unit fusing gas (`CO, NO2, VOCs, Ethanol`), HR/SpO2, and motion telemetry with on-device alerts & confidence-based hazard forecasting | **Hardware Prototype** |
-| **🦶 NeuroStep — Smart Rehab Insole**<br/><sub>`ESP32` · `5× FSR402` · `GPIO 27 Haptics` · `LiPo/TP4056` · `Firebase` · `React`</sub> | Closed-loop gait monitoring insole exploring bilateral centre-of-pressure symmetry, Mahalanobis instability detection, and predictive haptic feedback | **Hardware Prototype** |
+| **🛡️ SentinelX — Industrial Wearable**<br/><sub>`ESP32-C3` · `Grove Gas` · `MAX30102` · `ADXL345` · `OLED` · `Firebase`</sub> | Multi-modal worker safety unit fusing gas (`CO, NO2, VOCs, Ethanol`), HR/SpO2, and motion telemetry with on-device alerts & confidence-based hazard forecasting · [Repo ↗](https://github.com/Kebadan-2704/Sentinelx) | **Hardware Prototype** |
+| **🦶 NeuroStep — Smart Rehab Insole**<br/><sub>`ESP32` · `5× FSR402` · `GPIO 27 Haptics` · `LiPo/TP4056` · `Firebase` · `React`</sub> | Closed-loop gait monitoring insole exploring bilateral centre-of-pressure symmetry, Mahalanobis instability detection, and predictive haptic feedback · [Repo ↗](https://github.com/Kebadan-2704/Nureo-Step) · [Live ↗](https://nureo-step.vercel.app) | **Hardware Prototype** |
 | **🔐 Hybrid AI + Blockchain Verification**<br/><sub>`AI OCR` · `Soulbound Tokens` · `Smart Contracts` · `IPFS / Filecoin / Arweave` · `QR`</sub> | Dual-mode credential anti-fraud system: AI forgery checks on legacy certificates + tamper-evident on-chain issuance and revocation for new credentials | **Final-Year Architecture** |
 | **🩺 SensaStim TENS Neuro-Assist**<br/><sub>`IoT` · `Biomedical Sensors` · `TENS Stimulation`</sub> | Wearable neuro-assist concept combining physiological sensing with controlled transcutaneous electrical nerve stimulation | **Patent Ongoing**<br/><sub>2025</sub> |
 
@@ -143,10 +132,10 @@ class KebaDanielJ:
 |:--|:--|
 | **👗 PopClozet — Fashion Rental Platform**<br/><sub>`React` · `Vite` · `Node.js` · `Fastify` · `Prisma` · `PostgreSQL` · `Supabase`</sub> | Occasion-based rental marketplace with granular `GarmentInstance` tracking, reservations, laundry lifecycle, and damage reporting |
 | **📱 Core Mate — Personal AI Assistant**<br/><sub>`Kotlin` · `Room DB` · `Retrofit` · `Biometrics` · `LLaMA 3 API`</sub> | Native Android productivity suite integrating Planner, Budget, Biometric Vault, Notes, Health, Reminders, and an LLaMA 3 assistant |
-| **🎓 SkillRadar — AI Course Recommender**<br/><sub>`Python` · `Scikit-learn` · `React` · `Node.js` · `Express` · `Streamlit` · `LLM APIs`</sub> | NEP 2020-aligned course guidance engine combining questionnaire domain scoring, ML evaluation, and explainable student recommendations |
+| **🎓 SkillRadar — AI Course Recommender**<br/><sub>`Python` · `Scikit-learn` · `React` · `Node.js` · `Express` · `Streamlit` · `LLM APIs`</sub> | NEP 2020-aligned course guidance engine combining questionnaire domain scoring, ML evaluation, and explainable student recommendations · [Repo ↗](https://github.com/Kebadan-2704/Skill-Radar) |
 | **🅿️ Intelligent Mall Parking System**<br/><sub>`FastAPI` · `Server-Sent Events` · `React` · `Material UI` · `TanStack Query`</sub> | Multi-floor occupancy monitoring, real-time SSE updates, ANPR entry/exit workflows, and OTP-based vehicle claim verification |
-| **🤖 KEBA AI — 3D Virtual Companion**<br/><sub>`Next.js` · `TypeScript` · `Three.js` · `GSAP` · `Mixamo / ARKit`</sub> | Interactive 3D founder avatar with paper-tear entrance, guided website tour HUD, and allowlisted AI navigation & enquiry chat |
-| **🌐 Shipped Client & Community Builds**<br/><sub>`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Vercel`</sub> | Live: [Trinity Prayer House](https://trinityprayerhouse.com) ([repo](https://github.com/Kebadan-2704/TrinityPrayerHouseMadukkarai)) · [TPH Management](https://tph-management-system.vercel.app) · [DYRATEK](https://dyratek.vercel.app) · [Amos Frank](https://amos-frank.vercel.app) · [Costa Devices](https://costa-devices-kappa.vercel.app) · [Portfolio](https://github.com/Kebadan-2704/portfolio) |
+| **🤖 KEBA AI & OFFSCRIPT SOLUTION**<br/><sub>`Next.js` · `TypeScript` · `Three.js` · `GSAP` · `Mixamo / ARKit`</sub> | Studio platform and interactive 3D founder avatar with paper-tear entrance, guided website tour HUD, and allowlisted AI enquiry chat · [Repo ↗](https://github.com/Kebadan-2704/offscript-solution) · [Live ↗](https://offscript-solution.vercel.app) |
+| **🌐 Shipped Client & Community Builds**<br/><sub>`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Vercel`</sub> | [Trinity Prayer House](https://trinityprayerhouse.com) ([repo](https://github.com/Kebadan-2704/TrinityPrayerHouseMadukkarai)) · [TPH Management](https://tph-management-system.vercel.app) ([repo](https://github.com/Kebadan-2704/Tph-Management-System)) · [DYRATEK](https://dyratekredesign.vercel.app) ([repo](https://github.com/Kebadan-2704/dyratek_redesign)) · [Amos Frank](https://amos-frank.vercel.app) ([repo](https://github.com/Kebadan-2704/Amos-Frank-Portfolio)) · [Costa Devices](https://costa-devices-kappa.vercel.app) ([repo](https://github.com/Kebadan-2704/Costa-Devices)) · [Elshali Logistics](https://elshalilogistics.vercel.app) ([repo](https://github.com/Kebadan-2704/Elshali-logistics-)) · [Portfolio](https://keba-2704.vercel.app/) ([repo](https://github.com/Kebadan-2704/portfolio)) |
 
 <details>
 <summary><b>📐 System Architecture Blueprints (EMG-to-Speech · Smart Agro · SentinelX · NeuroStep)</b></summary>
@@ -165,13 +154,17 @@ class KebaDanielJ:
 <summary><b>📂 Additional Builds, Hardware Labs & Automation Systems</b></summary>
 <br/>
 
-- **Tri-Vent Smart Storage System** (`React · Vite · Material UI · Framer Motion · Multimodal AI`) — Multi-zone food cold-storage architecture with independent microclimate zones (non-veg, fruits, vegetables) and spoilage analytics.
-- **Plant Disease Detection via ML** (`Python · TensorFlow · OpenCV · CNN`) — Automated leaf-disease image classification workflow associated with a 2025 IEEE paper submission.
-- **Smart Safety Helmet** (`ESP8266 · ESP-12E · MPU6050 · FastAPI · Firebase · Twilio`) — Impact/abnormal-motion detection concept with automated emergency alert notifications.
+- **MedAssist AI — Multi-Agent Medical RAG** (`Python · Multi-Agent RAG · Streamlit`) — LLM-powered medical knowledge assistant with multi-agent retrieval pipeline · [Repo ↗](https://github.com/Kebadan-2704/A-New-Project)
+- **Tri-Vent Smart Storage System** (`React · TypeScript · Vite · Multimodal AI`) — Multi-zone food cold-storage monitoring dashboard with independent microclimate zones · [Repo ↗](https://github.com/Kebadan-2704/tri-vent-smart-storage-dashboard)
+- **Plant Disease Detection via ML** (`Python · TensorFlow · OpenCV · CNN`) — Automated leaf-disease image classification workflow associated with a 2025 IEEE paper submission · [Repo ↗](https://github.com/Kebadan-2704/Mini-Project)
+- **Smart Safety Helmet** (`ESP8266 · MPU6050 · FastAPI · Firebase · Twilio`) — Impact/abnormal-motion detection system with automated emergency alerts · [Repo ↗](https://github.com/Kebadan-2704/Helmet-guard) · [Live ↗](https://helmet-guard.vercel.app)
+- **Multi-Stream College Recommender (MLOps)** (`Python · XGBoost · MLflow · FastAPI · Docker · pytest`) — End-to-end ML training & tier-prediction pipeline with experiment tracking · [Repo ↗](https://github.com/Kebadan-2704/college-recommender-project)
+- **Career Recommendation System (MLOps)** (`Python · FastAPI · MLflow · Docker · pytest`) — End-to-end career prediction API & CI test pipeline · [Repo ↗](https://github.com/Kebadan-2704/my-mlops-project)
+- **Space Habitat Monitoring System (HACKNITE'25)** (`Python · Telemetry Simulation · JS`) — Astronaut health and cabin resource telemetry dashboard · [Repo ↗](https://github.com/Kebadan-2704/-Space-Habitat-Monitoring-System)
+- **UPI MDR Calculator** (`TypeScript · React · Tailwind`) — Merchant discount rate & transaction threshold calculator · [Repo ↗](https://github.com/Kebadan-2704/UPI-Calculator)
 - **Offline-First Sleep & Habit Tracker** (`Flutter · Dart · Supabase · Local Storage`) — Session-based sleep logging, offline-first persistence, cloud sync, and multi-reminder notifications.
 - **LifeRoute — Ambulance Dispatch System** (`Flutter · Node.js · Express · SQLite · Socket.IO`) — Dual-app driver/user emergency dispatch architecture with OTP authentication and live socket events.
 - **DataVault — Personal Digital Safe** (`Java Swing · JDBC · Oracle DB`) — Desktop vault application for structured personal record management.
-- **Multi-Stream College Recommender** (`Python · XGBoost · MLflow · Scikit-learn · Streamlit`) — End-to-end ML training pipeline with MLflow experiment tracking.
 - **FPGA Digital Audio & Hardware Labs** (`Altera Cyclone IV EP4CE6 · UltraScale+ FPGA`) — Implemented clock-slave D-MIC generator on UltraScale+ and Cyclone IV hardware bring-up.
 - **TPH Certificate & LinkedIn Workflows** (`Google Forms · Sheets · Drive · QR PDF · Gemini / Telegram`) — Automated QR-verified certificate generation, archival, and AI-assisted content workflows.
 - **API Testing Framework** (`Python · Postman · CI/CD`) — Repeatable backend endpoint validation and regression suite.
