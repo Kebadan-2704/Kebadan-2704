@@ -12,7 +12,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=58A6FF&center=true&vCenter=true&random=false&width=740&height=46&lines=B.Tech+AI+%26+Data+Science+%40+Karunya+(2022%E2%80%932026);Applied+AI+%C2%B7+Full-Stack+Web+%26+Mobile+%C2%B7+Embedded+IoT;EMG-to-Speech+%C2%B7+Agri-IoT+%C2%B7+Wearables+%C2%B7+SaaS+Builds;Build+with+purpose.+Innovate+with+integrity.+Ship+with+precision.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=58A6FF&center=true&vCenter=true&random=false&width=740&height=46&lines=Associate+Engineer+%40+Verticurl+%C2%B7+B.Tech+AI+%26+DS+(2026);Applied+AI+%C2%B7+Full-Stack+Web+%26+React+Native+%C2%B7+Embedded+IoT;EMG-to-Speech+%C2%B7+SentinelX+%C2%B7+NeuroStep+%C2%B7+SkillRadar;Build+with+purpose.+Innovate+with+integrity.+Ship+with+precision.)](https://git.io/typing-svg)
 
 </div>
 
@@ -47,20 +47,28 @@ class KebaDanielJ:
 
 <br clear="right"/>
 
-> I design and ship end-to-end systems bridging **applied machine learning**, **full-stack & mobile engineering**, and **embedded IoT hardware**—from facial EMG speech decoders and multi-sensor safety wearables to production web platforms and business automation under **OFFSCRIPT SOLUTION**.
+> I'm an **Associate Engineer at Verticurl** and B.Tech **AI & Data Science** graduate (2026) from Coimbatore, Tamil Nadu. I design and ship end-to-end systems bridging **applied machine learning**, **full-stack & mobile engineering**, and **embedded IoT hardware**—from facial EMG speech decoders and multi-sensor safety wearables to production web platforms and business automation under **OFFSCRIPT SOLUTION**.
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 💼 Experience
 
 <details open>
-<summary><b>👗 PopClozet</b> &nbsp;—&nbsp; <i>Full Stack Developer Intern</i> &nbsp;|&nbsp; <code>Jan 2026</code> &nbsp;|&nbsp; Product Engineering</summary>
+<summary><b>🏢 Verticurl</b> &nbsp;—&nbsp; <i>Associate Engineer</i> &nbsp;|&nbsp; <code>Jun 2026 – Present</code> &nbsp;|&nbsp; Coimbatore (On-site)</summary>
 <br/>
 
-<sub>`React` &nbsp;·&nbsp; `Vite` &nbsp;·&nbsp; `Node.js` &nbsp;·&nbsp; `Fastify` &nbsp;·&nbsp; `Prisma` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `Supabase`</sub>
+- Full-time **Associate Engineer** role following B.Tech graduation in Artificial Intelligence & Data Science.
 
-- Architected a full-stack fashion rental platform with occasion-based discovery and end-to-end garment lifecycle tracking (`GarmentInstance`, `Reservation`, `LaundryWorkflow`, `DamageReport`).
-- Built landing and early-access capture workflows, relational database schemas, and Fastify REST services.
+</details>
+
+<details open>
+<summary><b>👗 PopClozet</b> &nbsp;—&nbsp; <i>React Native &amp; Full Stack Developer Intern</i> &nbsp;|&nbsp; <code>Dec 2025 – Apr 2026</code> &nbsp;|&nbsp; Remote</summary>
+<br/>
+
+<sub>`React Native` &nbsp;·&nbsp; `React` &nbsp;·&nbsp; `Vite` &nbsp;·&nbsp; `Node.js` &nbsp;·&nbsp; `Express` &nbsp;·&nbsp; `Fastify` &nbsp;·&nbsp; `Prisma` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `Supabase`</sub>
+
+- Engineered interconnected Customer, Rider/Delivery, and Warehouse platforms utilizing **React Native** and Progressive Web App (PWA) architectures.
+- Architected backend services with **Node.js**, **Express**, **Fastify**, and **PostgreSQL / Prisma** to synchronize logistics, authentication, garment lifecycle tracking (`GarmentInstance`, `Reservation`, `LaundryWorkflow`), and inventory telemetry.
 
 </details>
 
@@ -94,9 +102,9 @@ class KebaDanielJ:
 
 <sub>`Node.js` &nbsp;·&nbsp; `JavaScript` &nbsp;·&nbsp; `MongoDB` &nbsp;·&nbsp; `REST APIs` &nbsp;·&nbsp; `HTML/CSS` &nbsp;·&nbsp; `E-Commerce`</sub>
 
-- Developed and tested full-stack features for an e-commerce platform powered by a **Node.js** backend.
+- Developed and tested full-stack features for an e-commerce platform powered by a **Node.js** and **MongoDB** backend.
 - Implemented RESTful APIs for shopping carts, order management, and user sessions alongside responsive UI views.
-- Performed endpoint debugging and validation to keep features reliable across devices.
+- Contributed to CI/CD workflows, automated testing scripts, and cross-environment debugging across devices.
 
 </details>
 
@@ -130,7 +138,7 @@ class KebaDanielJ:
 
 | Project | Highlights & Links |
 |:--|:--|
-| **👗 PopClozet — Fashion Rental Platform**<br/><sub>`React` · `Vite` · `Node.js` · `Fastify` · `Prisma` · `PostgreSQL` · `Supabase`</sub> | Occasion-based rental marketplace with granular `GarmentInstance` tracking, reservations, laundry lifecycle, and damage reporting |
+| **👗 PopClozet — Fashion Rental Platform**<br/><sub>`React Native` · `React` · `Node.js` · `Express` · `Fastify` · `Prisma` · `PostgreSQL`</sub> | Multi-platform Customer, Rider, and Warehouse ecosystem (React Native + PWA) with granular `GarmentInstance` lifecycle tracking, reservations, and laundry workflows |
 | **📱 Core Mate — Personal AI Assistant**<br/><sub>`Kotlin` · `Room DB` · `Retrofit` · `Biometrics` · `LLaMA 3 API`</sub> | Native Android productivity suite integrating Planner, Budget, Biometric Vault, Notes, Health, Reminders, and an LLaMA 3 assistant |
 | **🎓 SkillRadar — AI Course Recommender**<br/><sub>`Python` · `Scikit-learn` · `React` · `Node.js` · `Express` · `Streamlit` · `LLM APIs`</sub> | NEP 2020-aligned course guidance engine combining questionnaire domain scoring, ML evaluation, and explainable student recommendations · [Repo ↗](https://github.com/Kebadan-2704/Skill-Radar) |
 | **🅿️ Intelligent Mall Parking System**<br/><sub>`FastAPI` · `Server-Sent Events` · `React` · `Material UI` · `TanStack Query`</sub> | Multi-floor occupancy monitoring, real-time SSE updates, ANPR entry/exit workflows, and OTP-based vehicle claim verification |
@@ -167,6 +175,7 @@ class KebaDanielJ:
 - **DataVault — Personal Digital Safe** (`Java Swing · JDBC · Oracle DB`) — Desktop vault application for structured personal record management.
 - **FPGA Digital Audio & Hardware Labs** (`Altera Cyclone IV EP4CE6 · UltraScale+ FPGA`) — Implemented clock-slave D-MIC generator on UltraScale+ and Cyclone IV hardware bring-up.
 - **TPH Certificate & LinkedIn Workflows** (`Google Forms · Sheets · Drive · QR PDF · Gemini / Telegram`) — Automated QR-verified certificate generation, archival, and AI-assisted content workflows.
+- **FastAPI Image Classification & SRE Suite** (`Python · FastAPI · PyTorch · AWS · Postman`) — Production-oriented REST image-inference backend paired with automated API testing and cross-platform CI validation.
 - **API Testing Framework** (`Python · Postman · CI/CD`) — Repeatable backend endpoint validation and regression suite.
 
 </details>
@@ -191,6 +200,7 @@ class KebaDanielJ:
 **🤖 AI, ML & Data**
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-161B22?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
+![PyTorch](https://img.shields.io/badge/PyTorch-161B22?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
 ![Keras](https://img.shields.io/badge/Keras-161B22?style=for-the-badge&logo=keras&logoColor=D00000)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-161B22?style=for-the-badge&logo=scikit-learn&logoColor=F7931E)
 ![Pandas](https://img.shields.io/badge/Pandas-161B22?style=for-the-badge&logo=pandas&logoColor=70A5FD)
@@ -201,6 +211,7 @@ class KebaDanielJ:
 **🌐 Web, Mobile & 3D**
 
 ![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-161B22?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-161B22?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
 ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=339933)
@@ -231,6 +242,7 @@ class KebaDanielJ:
 ![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161B22?style=for-the-badge&logo=githubactions&logoColor=2088FF)
 ![Postman](https://img.shields.io/badge/Postman-161B22?style=for-the-badge&logo=postman&logoColor=FF6C37)
+![Bash](https://img.shields.io/badge/Bash-161B22?style=for-the-badge&logo=gnubash&logoColor=4EAA25)
 ![Linux](https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=FCC624)
 
 </div>
@@ -247,6 +259,7 @@ class KebaDanielJ:
 | 🏆 **Hackathon** | **Smart India Hackathon (SIH 2025)** | Team submission evaluator · 2025 |
 | 🤖 **Intensive** | **Kaggle 5-Day AI Agents Intensive** | Completed with Google ADK capstone · 2025 |
 | ⚡ **Hackathon** | **Gen AI Exchange & HACKNITE'25** | Google Cloud × Hack2skill · Space Habitat Bot · 2025 |
+| ☁️ **Cloud & AI** | **Oracle Cloud Infrastructure (OCI) AI Foundations Associate** | Oracle Certified · 2025 |
 | ☁️ **Cloud** | **AWS Basics & Google Cloud Foundations** | AWS (2025) · NPTEL / Google Cloud (2024) |
 | 🌐 **Networking & IoT** | **Computer Networks & IoT Certifications** | SWAYAM-NPTEL · 2025 |
 | 🐍 **Foundations** | **Python & C++ Certification** | Kaggle · 2023 |
@@ -258,7 +271,7 @@ class KebaDanielJ:
 
 | Degree | Institution | Period | Score |
 |:--|:--|:--:|:--:|
-| **B.Tech — Artificial Intelligence & Data Science** | Karunya Institute of Technology and Sciences | 2022–2026 | 7.1 / 10.0 CGPA |
+| **B.Tech — Artificial Intelligence & Data Science** | Karunya Institute of Technology and Sciences | 2022–2026 | 7.2 / 10.0 CGPA |
 | **Senior Secondary (XII)** | Lisieux Matric Hr. Sec. School, Coimbatore | 2022 | 68.0% |
 | **Secondary (X)** | Lisieux Matric Hr. Sec. School, Coimbatore | 2020 | 77.0% |
 

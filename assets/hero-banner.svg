@@ -87,7 +87,7 @@
       <animate attributeName="opacity" values="0.75;0" dur="2.2s" repeatCount="indefinite"/>
     </circle>
     <text x="76" y="53" class="mono" font-size="11.5" font-weight="600" fill="#38BDAE" letter-spacing="2">
-      COIMBATORE, INDIA  ·  B.TECH AI &amp; DATA SCIENCE (2022–2026)
+      COIMBATORE, INDIA  ·  ASSOCIATE ENGINEER @ VERTICURL
     </text>
 
     <!-- Hero Display Typography -->
@@ -98,7 +98,7 @@
       AI &amp; Data Science Engineer  ·  Full-Stack &amp; Mobile Builder  ·  Embedded IoT
     </text>
     <text x="54" y="184" class="mono" font-size="13.5" font-weight="500" fill="#70A5FD" letter-spacing="0.4">
-      @Kebadan-2704  ·  Building systems &amp; products under OFFSCRIPT SOLUTION
+      @Kebadan-2704  ·  B.Tech AI &amp; DS (2022–2026)  ·  OFFSCRIPT SOLUTION
     </text>
 
     <!-- Right-Side Animated Biosignal / Telemetry Module -->
