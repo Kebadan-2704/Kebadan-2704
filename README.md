@@ -1,243 +1,293 @@
 <div align="center">
 
-# Hi there, I'm Keba Daniel J 👋
+<img src="./assets/hero-banner.svg" width="100%" alt="Keba Daniel J — AI & Data Science Engineer, Full-Stack & Embedded IoT Builder"/>
 
-### AI & Data Science Engineer · Patent-Pending Innovator · Builder · Freelancer 
+<br/><br/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=Kebadan-2704&color=70a5fd&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/Kebadan-2704)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-keba--daniel--j-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/keba-daniel-j)
-[![Gmail](https://img.shields.io/badge/Gmail-kebadan2704-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kebadan2704@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Kebadan--2704-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kebadan-2704)
+[![Profile Views](https://komarev.com/ghpvc/?username=Kebadan-2704&color=38BDAE&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/Kebadan-2704)
+[![Portfolio](https://img.shields.io/badge/Portfolio-keba--2704.vercel.app-1E293B?style=for-the-badge&labelColor=0D1117&logo=vercel&logoColor=38BDAE)](https://keba-2704.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-keba--daniel--j-1E293B?style=for-the-badge&labelColor=0D1117&logo=linkedin&logoColor=70A5FD)](https://linkedin.com/in/keba-daniel-j)
+[![Email](https://img.shields.io/badge/Email-kebadan2704-1E293B?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=EA4335)](mailto:kebadan2704@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Kebadan--2704-1E293B?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=F0F6FC)](https://github.com/Kebadan-2704)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=70A5FD&center=true&vCenter=true&random=false&width=700&height=50&lines=B.Tech+AI+%26+Data+Science+%40+Karunya+%F0%9F%8E%93;2x+Patent-Pending+Project+Builder+%F0%9F%94%AC;Python+%7C+Kotlin+%7C+Node.js+%7C+TensorFlow+%E2%9A%A1;Full-Stack+%E2%86%92+Cloud+%E2%86%92+Deep+Learning+%F0%9F%9A%80)](https://git.io/typing-svg)
+<br/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=58A6FF&center=true&vCenter=true&random=false&width=740&height=46&lines=B.Tech+AI+%26+Data+Science+%40+Karunya+(2022%E2%80%932026);Applied+AI+%C2%B7+Full-Stack+Web+%26+Mobile+%C2%B7+Embedded+IoT;EMG-to-Speech+%C2%B7+Agri-IoT+%C2%B7+Wearables+%C2%B7+SaaS+Builds;Build+with+purpose.+Innovate+with+integrity.+Ship+with+precision.)](https://git.io/typing-svg)
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🧑‍💻 About Me
+## 🧑‍💻 About & System Architecture
 
-<img align="right" width="320" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+<img align="right" width="355" src="./assets/system-card.svg" alt="Three-tier engineering flow: Edge Sensors to AI Engine to Product Cloud"/>
 
 ```python
-class DanielJ:
-    def __init__(self):
-        self.name             = "Keba Daniel J"
-        self.username         = "Kebadan-2704"
-        self.location         = "Coimbatore, Tamil Nadu 🇮🇳"
-        self.degree           = "B.Tech AI & Data Science (2026)"
-        self.college          = "Karunya Institute of Tech & Sciences"
-        self.stack            = [
-            "Python", "Kotlin/Java", "Node.js",
-            "TensorFlow", "Scikit-learn", "React",
-            "AWS", "GCP (Vertex AI, BigQuery)",
-            "Docker", "REST APIs", "IoT (ESP8266)"
-        ]
-        self.learning_now     = [
-            "Federated Learning",
-            "LLM Fine-tuning",
-            "MLOps on GCP"
-        ]
-        self.patents_pending  = 2
-        self.fun_fact         = "Built a CNN that decodes EMG → speech 🧠🎙️"
+class KebaDanielJ:
+    name = "Keba Daniel J"
+    handle = "@Kebadan-2704"
+    location = "Coimbatore, Tamil Nadu, India"
+    degree = "B.Tech AI & Data Science (2022–2026)"
+    college = "Karunya Inst. of Tech & Sciences"
+    focus = [
+        "Applied AI, Deep Learning & LLMs",
+        "Full-Stack Web & Native/Cross Mobile",
+        "Embedded IoT & Edge Telemetry",
+    ]
+    studio = "OFFSCRIPT SOLUTION"
 
-    def motto(self) -> str:
-        return "Build with purpose. Innovate with integrity. Ship with precision. 🚀"
-
-me = DanielJ()
-print(me.motto())
+    @staticmethod
+    def motto() -> str:
+        return (
+            "Build with purpose. "
+            "Innovate with integrity. "
+            "Ship with precision."
+        )
 ```
 
 <br clear="right"/>
 
----
+> I design and ship end-to-end systems bridging **applied machine learning**, **full-stack & mobile engineering**, and **embedded IoT hardware**—from facial EMG speech decoders and multi-sensor safety wearables to production web platforms and business automation under **OFFSCRIPT SOLUTION**.
 
-## 🛠️ Tech Stack
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-<div align="center">
+## 🧭 Core Engineering Pillars
 
-**💻 Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-**🤖 AI / ML / Data Science**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-**🌐 Web & Mobile**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Retrofit](https://img.shields.io/badge/Retrofit-48B983?style=for-the-badge&logo=android&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-**☁️ Cloud & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Vertex AI](https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![IoT ESP8266](https://img.shields.io/badge/IoT_ESP8266-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-
-**🗄️ Databases & Tools**
-
-![Room DB](https://img.shields.io/badge/Room_DB-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</div>
-
----
-
-## 💼 Work Experience
-
-<details>
-<summary><b>🌱 Bhumisoil — Data Scientist Intern &nbsp;|&nbsp; Sep 2025 – Dec 2025 &nbsp;|&nbsp; Remote 🌐</b></summary>
-<br/>
-
-> `Python` &nbsp; `Scikit-learn` &nbsp; `Pandas` &nbsp; `Machine Learning` &nbsp; `Agri-Tech`
-
-- 🌾 Applying Python & ML to analyze agricultural data and build spoilage/yield predictive models.
-- 🧹 Writing production-grade data pipelines for processing and model implementation.
-- 🤝 Contributing in a cross-functional AI team focused on precision farming innovation.
-- 📦 Deploying model scripts aligned with real-world agricultural use-cases.
-
-</details>
-
-<details>
-<summary><b>📡 Skill Radar — Data Science Intern &nbsp;|&nbsp; May 2025 – Jun 2025 &nbsp;|&nbsp; Coimbatore, India</b></summary>
-<br/>
-
-> `Python` &nbsp; `Scikit-learn` &nbsp; `Streamlit` &nbsp; `Recommendation Systems` &nbsp; `NEP 2020`
-
-- 🔍 Built a **Python recommendation engine** (Scikit-learn) aligned with NEP 2020 to guide students toward optimal courses.
-- 📊 Developed **Streamlit dashboards** translating ML outputs into clear insights for non-technical users.
-- 🧠 Iterated on model accuracy and UX with the product team.
-- 🚀 End-to-end AI platform delivered within a **2-month internship**.
-
-</details>
-
-<details>
-<summary><b>🛒 P G Softwares — Full Stack Intern &nbsp;|&nbsp; Jun 2024 – Jul 2024 &nbsp;|&nbsp; Coimbatore, India</b></summary>
-<br/>
-
-> `Node.js` &nbsp; `JavaScript` &nbsp; `REST APIs` &nbsp; `HTML/CSS` &nbsp; `E-Commerce`
-
-- 🏗️ Developed and tested features for a full-stack e-commerce site with **Node.js** backend.
-- 📡 Built RESTful APIs for cart, orders, and user sessions.
-- 📱 Ensured responsive front-end design across all screen sizes.
-- ✅ Conducted endpoint testing to maintain stability and feature integrity.
-
-</details>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-| 🔬 Project | ⚙️ Stack | ✨ Highlights |
+| Domain | What I Architect & Ship | Core Stack |
 |:--|:--|:--|
-| 🧠 **EMG-to-Speech Decoder** | Python · 1D-CNN · Transformer · Federated Learning · Streamlit | Wearable AI; facial EMG → speech; differential privacy; live TTS |
-| 🌡️ **Smart Agro Cooling System** ⚠️ *Patent-Pending* | Python · IoT ESP8266 · ML · Peltier · Cloud | **35% spoilage reduction**; AI prediction; solar-battery hybrid; filed 2025 |
-| 📱 **Core Mate – Personal Assistant** | Kotlin · Room DB · Retrofit · LLaMA 3 API | Full Android app; secure local storage; LLaMA 3 AI integration |
-| 🎓 **AI Course Recommender** | Node.js · Express · React · OpenAI API | Full-stack; RESTful AI; NEP 2020 aligned student guidance |
-| 🧪 **API Testing Framework** | Python · Postman · CI/CD | Backend automation; Postman integration; SDLC endpoint validation |
+| **Applied AI & R&D** | Signal decoding, computer vision, recommendation engines, LLM & agent workflows | `Python` `TensorFlow` `Scikit-learn` `XGBoost` `OpenCV` `MLflow` |
+| **Full-Stack & Mobile** | Production rental/SaaS platforms, interactive 3D web apps, Android & Flutter apps | `TypeScript` `React` `Next.js` `Node.js` `FastAPI` `Kotlin` `Flutter` |
+| **Embedded & IoT** | Multi-sensor wearables, gait & industrial hazard telemetry, smart thermal control | `ESP32` `ESP32-C3` `ESP8266` `Firebase` `TinyML` `FPGA Labs` |
+| **Product & Client Delivery** | Commercial web builds, workflow automation, SEO/performance optimization, UI systems | `PostgreSQL` `Supabase` `Prisma` `Vercel` `Cloudflare` `Docker` |
 
-</div>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
----
+## 💼 Experience
 
-## 🏅 Achievements & Certifications
+<details open>
+<summary><b>👗 PopClozet</b> &nbsp;—&nbsp; <i>Full Stack Developer Intern</i> &nbsp;|&nbsp; <code>Jan 2026</code> &nbsp;|&nbsp; Product Engineering</summary>
+<br/>
+
+<sub>`React` &nbsp;·&nbsp; `Vite` &nbsp;·&nbsp; `Node.js` &nbsp;·&nbsp; `Fastify` &nbsp;·&nbsp; `Prisma` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `Supabase`</sub>
+
+- Architected a full-stack fashion rental platform with occasion-based discovery and end-to-end garment lifecycle tracking (`GarmentInstance`, `Reservation`, `LaundryWorkflow`, `DamageReport`).
+- Built landing and early-access capture workflows, relational database schemas, and Fastify REST services.
+
+</details>
+
+<details>
+<summary><b>🌱 Bhumisoil</b> &nbsp;—&nbsp; <i>Data Scientist Intern</i> &nbsp;|&nbsp; <code>Sep 2025 – Dec 2025</code> &nbsp;|&nbsp; Remote</summary>
+<br/>
+
+<sub>`Python` &nbsp;·&nbsp; `Scikit-learn` &nbsp;·&nbsp; `Pandas` &nbsp;·&nbsp; `Machine Learning` &nbsp;·&nbsp; `Agri-Tech`</sub>
+
+- Applied Python and ML pipelines to agricultural datasets for spoilage and crop-yield predictive modeling.
+- Built data preprocessing workflows and model scripts aligned with real-world precision farming use cases.
+- Collaborated in a cross-functional AI team delivering data-driven agri-tech solutions.
+
+</details>
+
+<details>
+<summary><b>📡 Nandha Infotech (SkillRadar)</b> &nbsp;—&nbsp; <i>Data Science &amp; Business Analyst Intern</i> &nbsp;|&nbsp; <code>May 2025 – Jun 2025</code> &nbsp;|&nbsp; Coimbatore</summary>
+<br/>
+
+<sub>`Python` &nbsp;·&nbsp; `Scikit-learn` &nbsp;·&nbsp; `Streamlit` &nbsp;·&nbsp; `Recommendation Systems` &nbsp;·&nbsp; `LLM APIs` &nbsp;·&nbsp; `NEP 2020`</sub>
+
+- Built **SkillRadar**, a Python/Scikit-learn course recommendation engine aligned with India's NEP 2020 framework across 120+ student survey responses and structured domain scoring.
+- Designed REST endpoints (`GET /questions`, `POST /recommend`) and interactive **Streamlit** dashboards translating ML match percentages for non-technical users.
+- Explored multi-provider LLM integrations (OpenAI, Gemini, DeepSeek, LLaMA 3) and shipped the end-to-end prototype within a 2-month internship.
+
+</details>
+
+<details>
+<summary><b>🛒 P G Softwares</b> &nbsp;—&nbsp; <i>Full Stack Intern</i> &nbsp;|&nbsp; <code>Jun 2024 – Jul 2024</code> &nbsp;|&nbsp; Coimbatore</summary>
+<br/>
+
+<sub>`Node.js` &nbsp;·&nbsp; `JavaScript` &nbsp;·&nbsp; `MongoDB` &nbsp;·&nbsp; `REST APIs` &nbsp;·&nbsp; `HTML/CSS` &nbsp;·&nbsp; `E-Commerce`</sub>
+
+- Developed and tested full-stack features for an e-commerce platform powered by a **Node.js** backend.
+- Implemented RESTful APIs for shopping carts, order management, and user sessions alongside responsive UI views.
+- Performed endpoint debugging and validation to keep features reliable across devices.
+
+</details>
+
+<details>
+<summary><b>⚡ OFFSCRIPT SOLUTION</b> &nbsp;—&nbsp; <i>Independent Full-Stack &amp; AI Product Builder</i> &nbsp;|&nbsp; <code>2026</code> &nbsp;|&nbsp; Freelance &amp; Studio</summary>
+<br/>
+
+<sub>`Next.js` &nbsp;·&nbsp; `React` &nbsp;·&nbsp; `TypeScript` &nbsp;·&nbsp; `Tailwind CSS` &nbsp;·&nbsp; `Three.js` &nbsp;·&nbsp; `GSAP` &nbsp;·&nbsp; `Automation`</sub>
+
+- Delivering corporate websites, custom web platforms, digital branding, and workflow automations for commercial and community clients.
+- Built custom interactive experiences including **KEBA AI** (3D Three.js/GSAP founder companion), **DYRATEK**, **Trinity Prayer House**, **Amos Frank**, and **Costa Devices**.
+
+</details>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 🚀 Featured Work
+
+### 🧠 Applied AI, Research & Hardware / IoT
+
+| Project | Architecture & Highlights | Status |
+|:--|:--|:--|
+| **🧠 EMG-to-Speech Hybrid Decoder**<br/><sub>`Python` · `1D-CNN` · `Transformer` · `Federated Learning` · `DP` · `Streamlit` · `TTS`</sub> | Entropy-regularized self-calibrating pipeline decoding facial EMG time-series signals into live text-to-speech with privacy-preserving training concepts | `R&D Prototype` |
+| **🌡️ Smart Agro Dual-Mode Cooling**<br/><sub>`Python` · `ESP8266` · `ML` · `Peltier` · `Solar-Battery` · `Cloud IoT`</sub> | Predictive spoilage monitoring paired with dual-mode thermoelectric cooling and hybrid solar-battery power; reported/targeted **~35% spoilage reduction** | `Patent Pending · 2025` |
+| **🛡️ SentinelX — Industrial Wearable**<br/><sub>`ESP32-C3` · `Grove Gas` · `MAX30102` · `ADXL345` · `OLED` · `Firebase`</sub> | Multi-modal worker safety unit fusing gas (`CO, NO2, VOCs, Ethanol`), HR/SpO2, and motion telemetry with on-device alerts & confidence-based hazard forecasting | `Hardware Prototype` |
+| **🦶 NeuroStep — Smart Rehab Insole**<br/><sub>`ESP32` · `5× FSR402` · `GPIO 27 Haptics` · `LiPo/TP4056` · `Firebase` · `React`</sub> | Closed-loop gait monitoring insole exploring bilateral centre-of-pressure symmetry, Mahalanobis instability detection, and predictive haptic feedback | `Hardware Prototype` |
+| **🔐 Hybrid AI + Blockchain Verification**<br/><sub>`AI OCR` · `Soulbound Tokens` · `Smart Contracts` · `IPFS / Filecoin / Arweave` · `QR`</sub> | Dual-mode credential anti-fraud system: AI forgery checks on legacy certificates + tamper-evident on-chain issuance and revocation for new credentials | `Final-Year Architecture` |
+| **🩺 SensaStim TENS Neuro-Assist**<br/><sub>`IoT` · `Biomedical Sensors` · `TENS Stimulation`</sub> | Wearable neuro-assist concept combining physiological sensing with controlled transcutaneous electrical nerve stimulation | `Patent Ongoing · 2025` |
+
+### 💻 Full-Stack, Mobile & Shipped Web
+
+| Project | Highlights & Links |
+|:--|:--|
+| **👗 PopClozet — Fashion Rental Platform**<br/><sub>`React` · `Vite` · `Node.js` · `Fastify` · `Prisma` · `PostgreSQL` · `Supabase`</sub> | Occasion-based rental marketplace with granular `GarmentInstance` tracking, reservations, laundry lifecycle, and damage reporting |
+| **📱 Core Mate — Personal AI Assistant**<br/><sub>`Kotlin` · `Room DB` · `Retrofit` · `Biometrics` · `LLaMA 3 API`</sub> | Native Android productivity suite integrating Planner, Budget, Biometric Vault, Notes, Health, Reminders, and an LLaMA 3 assistant |
+| **🎓 SkillRadar — AI Course Recommender**<br/><sub>`Python` · `Scikit-learn` · `React` · `Node.js` · `Express` · `Streamlit` · `LLM APIs`</sub> | NEP 2020-aligned course guidance engine combining questionnaire domain scoring, ML evaluation, and explainable student recommendations |
+| **🅿️ Intelligent Mall Parking System**<br/><sub>`FastAPI` · `Server-Sent Events` · `React` · `Material UI` · `TanStack Query`</sub> | Multi-floor occupancy monitoring, real-time SSE updates, ANPR entry/exit workflows, and OTP-based vehicle claim verification |
+| **🤖 KEBA AI — 3D Virtual Companion**<br/><sub>`Next.js` · `TypeScript` · `Three.js` · `GSAP` · `Mixamo / ARKit`</sub> | Interactive 3D founder avatar with paper-tear entrance, guided website tour HUD, and allowlisted AI navigation & enquiry chat |
+| **🌐 Shipped Client & Community Builds**<br/><sub>`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Vercel`</sub> | Live: [Trinity Prayer House](https://trinityprayerhouse.com) ([repo](https://github.com/Kebadan-2704/TrinityPrayerHouseMadukkarai)) · [TPH Management](https://tph-management-system.vercel.app) · [DYRATEK](https://dyratek.vercel.app) · [Amos Frank](https://amos-frank.vercel.app) · [Costa Devices](https://costa-devices-kappa.vercel.app) · [Portfolio](https://github.com/Kebadan-2704/portfolio) |
+
+<details>
+<summary><b>📐 System Architecture Blueprints (EMG-to-Speech · Smart Agro · SentinelX · NeuroStep)</b></summary>
+<br/>
+
+```text
+[EMG-to-Speech]   Facial EMG ─▶ Preprocessing ─▶ 1D-CNN ─▶ Transformer ─▶ Text ─▶ Live TTS
+[Smart Agro IoT]  Sensors ─▶ ESP8266 ─▶ Cloud ML Spoilage Model ─▶ Peltier + Solar Hybrid
+[SentinelX]       Gas + MAX30102 + ADXL345 ─▶ ESP32-C3 ─▶ Multi-Modal Forecast ─▶ OLED / App
+[NeuroStep]       Left/Right FSR402 ─▶ ESP32 ─▶ Bilateral Symmetry & Mahalanobis ─▶ Haptics
+```
+
+</details>
+
+<details>
+<summary><b>📂 Additional Builds, Hardware Labs & Automation Systems</b></summary>
+<br/>
+
+- **Tri-Vent Smart Storage System** (`React · Vite · Material UI · Framer Motion · Multimodal AI`) — Multi-zone food cold-storage architecture with independent microclimate zones (non-veg, fruits, vegetables) and spoilage analytics.
+- **Plant Disease Detection via ML** (`Python · TensorFlow · OpenCV · CNN`) — Automated leaf-disease image classification workflow associated with a 2025 IEEE paper submission.
+- **Smart Safety Helmet** (`ESP8266 · ESP-12E · MPU6050 · FastAPI · Firebase · Twilio`) — Impact/abnormal-motion detection concept with automated emergency alert notifications.
+- **Offline-First Sleep & Habit Tracker** (`Flutter · Dart · Supabase · Local Storage`) — Session-based sleep logging, offline-first persistence, cloud sync, and multi-reminder notifications.
+- **LifeRoute — Ambulance Dispatch System** (`Flutter · Node.js · Express · SQLite · Socket.IO`) — Dual-app driver/user emergency dispatch architecture with OTP authentication and live socket events.
+- **DataVault — Personal Digital Safe** (`Java Swing · JDBC · Oracle DB`) — Desktop vault application for structured personal record management.
+- **Multi-Stream College Recommender** (`Python · XGBoost · MLflow · Scikit-learn · Streamlit`) — End-to-end ML training pipeline with MLflow experiment tracking.
+- **FPGA Digital Audio & Hardware Labs** (`Altera Cyclone IV EP4CE6 · UltraScale+ FPGA`) — Implemented clock-slave D-MIC generator on UltraScale+ and Cyclone IV hardware bring-up.
+- **TPH Certificate & LinkedIn Workflows** (`Google Forms · Sheets · Drive · QR PDF · Gemini / Telegram`) — Automated QR-verified certificate generation, archival, and AI-assisted content workflows.
+- **API Testing Framework** (`Python · Postman · CI/CD`) — Repeatable backend endpoint validation and regression suite.
+
+</details>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 🛠️ Technology Stack
 
 <div align="center">
 
-| 🎖️ | Achievement | Details |
-|:---:|:--|:--|
-| 🏛️ | **Patent Pending** — Smart Agro Dual-Mode Cooling System | AI + IoT + thermoelectric cooling · 2025 |
-| 🏛️ | **Patent Ongoing** — SensaStim TENS Neuro-Assist | IoT-based neuro-assist device · 2025 |
-| 📄 | **IEEE Paper** — Plant Disease Detection via ML | CNN image classification · submitted 2025 |
-| ☁️ | **AWS Basics Certification** | Amazon Web Services · 2025 |
-| 🌐 | **Computer Networks & Internet Protocol** | NPTEL · 2025 |
-| ☁️ | **Google Cloud Foundations** | NPTEL / Google Cloud · 2024 |
-| 🐍 | **Python & C++ Certification** | Kaggle · 2023 |
-| 🤝 | **Dept. Spiritual Coordinator** | ATOM · Karunya Institute · 2025–Present |
+<sub>**LANGUAGES**</sub><br/>
+![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
+![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Kotlin](https://img.shields.io/badge/Kotlin-161B22?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
+![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
+![Dart](https://img.shields.io/badge/Dart-161B22?style=for-the-badge&logo=dart&logoColor=0175C2)
+![C++](https://img.shields.io/badge/C++-161B22?style=for-the-badge&logo=cplusplus&logoColor=00599C)
+![SQL](https://img.shields.io/badge/SQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1)
+
+<br/>
+<sub>**AI, ML & DATA**</sub><br/>
+![TensorFlow](https://img.shields.io/badge/TensorFlow-161B22?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
+![Keras](https://img.shields.io/badge/Keras-161B22?style=for-the-badge&logo=keras&logoColor=D00000)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-161B22?style=for-the-badge&logo=scikit-learn&logoColor=F7931E)
+![Pandas](https://img.shields.io/badge/Pandas-161B22?style=for-the-badge&logo=pandas&logoColor=70A5FD)
+![OpenCV](https://img.shields.io/badge/OpenCV-161B22?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
+![MLflow](https://img.shields.io/badge/MLflow-161B22?style=for-the-badge&logo=mlflow&logoColor=0194E2)
+![Streamlit](https://img.shields.io/badge/Streamlit-161B22?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+
+<br/>
+<sub>**WEB, MOBILE & 3D**</sub><br/>
+![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-161B22?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Express.js](https://img.shields.io/badge/Express.js-161B22?style=for-the-badge&logo=express&logoColor=FFFFFF)
+![Fastify](https://img.shields.io/badge/Fastify-161B22?style=for-the-badge&logo=fastify&logoColor=FFFFFF)
+![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Flutter](https://img.shields.io/badge/Flutter-161B22?style=for-the-badge&logo=flutter&logoColor=02569B)
+![Android](https://img.shields.io/badge/Android-161B22?style=for-the-badge&logo=android&logoColor=3DDC84)
+![Three.js](https://img.shields.io/badge/Three.js-161B22?style=for-the-badge&logo=threedotjs&logoColor=FFFFFF)
+
+<br/>
+<sub>**DATABASES, CLOUD & DEVOPS**</sub><br/>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![Supabase](https://img.shields.io/badge/Supabase-161B22?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
+![Firebase](https://img.shields.io/badge/Firebase-161B22?style=for-the-badge&logo=firebase&logoColor=FFCA28)
+![Prisma](https://img.shields.io/badge/Prisma-161B22?style=for-the-badge&logo=prisma&logoColor=38BDAE)
+![AWS](https://img.shields.io/badge/AWS-161B22?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
+![GCP](https://img.shields.io/badge/GCP-161B22?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
+![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Vercel](https://img.shields.io/badge/Vercel-161B22?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
+
+<br/>
+<sub>**EMBEDDED, IOT & TOOLING**</sub><br/>
+![ESP32 / ESP8266](https://img.shields.io/badge/ESP32_%2F_ESP8266-161B22?style=for-the-badge&logo=espressif&logoColor=E7352C)
+![Arduino](https://img.shields.io/badge/Arduino-161B22?style=for-the-badge&logo=arduino&logoColor=00878F)
+![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161B22?style=for-the-badge&logo=githubactions&logoColor=2088FF)
+![Postman](https://img.shields.io/badge/Postman-161B22?style=for-the-badge&logo=postman&logoColor=FF6C37)
+![Linux](https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=FCC624)
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 🏅 Patents, Research, Hackathons & Certifications
+
+| Category | Milestone | Details |
+|:--|:--|:--|
+| 🏛️ **Patent Pending** | **Smart Agro Dual-Mode Cooling System** | AI + IoT + Peltier thermoelectric cooling · 2025 |
+| 🏛️ **Patent Ongoing** | **SensaStim TENS Neuro-Assist** | IoT neuro-assist wearable concept · 2025 |
+| 📄 **IEEE Submission** | **Plant Disease Detection via ML** | CNN-based leaf image classification · Submitted 2025 |
+| 🏆 **Hackathon** | **Smart India Hackathon (SIH 2025)** | Team submission evaluator · 2025 |
+| 🤖 **Intensive** | **Kaggle 5-Day AI Agents Intensive** | Completed with Google ADK capstone · 2025 |
+| ⚡ **Hackathon** | **Gen AI Exchange & HACKNITE'25** | Google Cloud × Hack2skill · Space Habitat Bot · 2025 |
+| ☁️ **Cloud** | **AWS Basics & Google Cloud Foundations** | AWS (2025) · NPTEL / Google Cloud (2024) |
+| 🌐 **Networking & IoT** | **Computer Networks & IoT Certifications** | SWAYAM-NPTEL · 2025 |
+| 🐍 **Foundations** | **Python & C++ Certification** | Kaggle · 2023 |
+| 🤝 **Leadership** | **Department Spiritual Coordinator** | ATOM · Karunya Institute · 2025–Present |
+
+<br/>
 
 ## 🎓 Education
 
-<div align="center">
-
-| 📚 Degree | 🏫 Institution | 📅 Year | 📊 Score |
+| Degree | Institution | Period | Score |
 |:--|:--|:--:|:--:|
-| B.Tech — AI & Data Science | Karunya Institute of Technology and Sciences | 2022–2026 | 7.1 / 10.0 CGPA |
-| Senior Secondary (XII) | Lisieux Matric Hr. Sec. School, Coimbatore | 2022 | 68.0% |
-| Secondary (X) | Lisieux Matric Hr. Sec. School, Coimbatore | 2020 | 77.0% |
+| **B.Tech — Artificial Intelligence & Data Science** | Karunya Institute of Technology and Sciences | 2022–2026 | 7.1 / 10.0 CGPA |
+| **Senior Secondary (XII)** | Lisieux Matric Hr. Sec. School, Coimbatore | 2022 | 68.0% |
+| **Secondary (X)** | Lisieux Matric Hr. Sec. School, Coimbatore | 2020 | 77.0% |
 
-</div>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
----
+## 🌱 Currently Exploring & Engineering Focus
 
-## 📊 GitHub Activity
-
-<div align="center">
-
-<a href="https://github.com/Kebadan-2704">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kebadan-2704&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" />
-</a>
-
-</div>
-
-<div align="center">
-
-![commits](https://img.shields.io/badge/Total%20Commits-Active-70a5fd?style=for-the-badge&logo=github&logoColor=white)
-![repos](https://img.shields.io/badge/Repos-Growing-bf91f3?style=for-the-badge&logo=github&logoColor=white)
-![patents](https://img.shields.io/badge/Patents%20Filed-2-38bdae?style=for-the-badge&logo=academia&logoColor=white)
-![cgpa](https://img.shields.io/badge/CGPA-7.1%2F10-f7931e?style=for-the-badge&logo=graduation-cap&logoColor=white)
-
-</div>
-
----
-
-## 🌱 Currently Learning
-
-```
-🤖 Federated Learning        →  Differential Privacy · Secure Aggregation · Cross-Silo FL
-🧩 Transformer Architecture  →  Self-Attention · ViTs · LLM Fine-tuning
-☁️  MLOps & CI/CD            →  Model Versioning · Docker Pipelines · GitHub Actions
-🌐 Cloud-Native Dev          →  GCP BigQuery · Vertex AI · Serverless Functions
-📡 IoT + Edge AI             →  TinyML · ESP32 · Model Quantization for Edge Deployment
-📊 Advanced Data Viz         →  Plotly Dash · D3.js · Tableau Advanced
+```text
+🤖 Production AI     →  RAG · Structured Outputs · Eval · AI Agents
+🔒 Privacy & Edge    →  Federated Learning · Differential Privacy · TinyML
+☁️  MLOps & Cloud    →  MLflow · Docker · GitHub Actions · Vertex AI
+🌐 Interactive 3D    →  Next.js · TypeScript · Three.js · GSAP
+📡 Embedded & IoT    →  ESP32 / ESP32-C3 · Sensor Fusion · Edge Audio
 ```
 
----
-
 <div align="center">
 
-**💬 *"Build with purpose. Innovate with integrity. Ship with precision."***
+<br/>
 
-**— Daniel J · [@Kebadan-2704](https://github.com/Kebadan-2704)**
+***"Build with purpose. Innovate with integrity. Ship with precision."***
 
-![wave](https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf/bottom_header.svg)
+**— Keba Daniel J · [@Kebadan-2704](https://github.com/Kebadan-2704) · [Portfolio](https://keba-2704.vercel.app/) · [LinkedIn](https://linkedin.com/in/keba-daniel-j)**
+
+<img src="./assets/footer-wave.svg" width="100%" alt="Animated wave footer"/>
 
 </div>

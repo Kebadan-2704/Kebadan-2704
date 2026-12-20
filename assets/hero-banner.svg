@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="Keba Daniel J — AI and Data Science Engineer, Full-Stack and Embedded IoT Builder">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1322"/>
+    </linearGradient>
+
+    <radialGradient id="glowBlue" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#70A5FD" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#70A5FD" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowTeal" cx="85%" cy="35%" r="42%">
+      <stop offset="0%" stop-color="#38BDAE" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDAE" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#70A5FD" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDAE" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#BF91F3" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#70A5FD"/>
+      <stop offset="55%" stop-color="#38BDAE"/>
+      <stop offset="100%" stop-color="#BF91F3"/>
+    </linearGradient>
+
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.45"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="318" rx="16"/>
+    </clipPath>
+
+    <clipPath id="scopeClip">
+      <rect x="790" y="34" width="358" height="170" rx="12"/>
+    </clipPath>
+
+    <style>
+      .sans {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      }
+      .wave-primary {
+        stroke-dasharray: 18 8;
+        animation: dashFlow 3.2s linear infinite;
+      }
+      .wave-secondary {
+        stroke-dasharray: 10 10;
+        animation: dashFlowRev 4.5s linear infinite;
+      }
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 52; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes dashFlowRev {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: 40; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Obsidian Canvas -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#dotGrid)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glowBlue)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glowTeal)"/>
+
+    <!-- Animated Top Edge Light Sweep -->
+    <rect x="-320" y="1" width="320" height="2" fill="url(#beamGrad)">
+      <animate attributeName="x" from="-320" to="1200" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Live Status Eyebrow -->
+    <circle cx="58" cy="49" r="4.5" fill="#38BDAE">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="58" cy="49" r="4.5" fill="none" stroke="#38BDAE" stroke-width="1.5">
+      <animate attributeName="r" values="4.5;13" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="76" y="53" class="mono" font-size="11.5" font-weight="600" fill="#38BDAE" letter-spacing="2">
+      COIMBATORE, INDIA  ·  B.TECH AI &amp; DATA SCIENCE (2022–2026)
+    </text>
+
+    <!-- Hero Display Typography -->
+    <text x="52" y="118" class="sans" font-size="52" font-weight="800" fill="#F8FAFC" letter-spacing="-1.2">
+      Keba Daniel J
+    </text>
+    <text x="54" y="154" class="sans" font-size="19.5" font-weight="500" fill="#CBD5E1" letter-spacing="0.2">
+      AI &amp; Data Science Engineer  ·  Full-Stack &amp; Mobile Builder  ·  Embedded IoT
+    </text>
+    <text x="54" y="184" class="mono" font-size="13.5" font-weight="500" fill="#70A5FD" letter-spacing="0.4">
+      @Kebadan-2704  ·  Building systems &amp; products under OFFSCRIPT SOLUTION
+    </text>
+
+    <!-- Right-Side Animated Biosignal / Telemetry Module -->
+    <rect x="790" y="34" width="358" height="170" rx="12" fill="#080D16" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2"/>
+
+    <g clip-path="url(#scopeClip)">
+      <!-- Subtle Scope Reference Lines -->
+      <line x1="790" y1="84" x2="1148" y2="84" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 6"/>
+      <line x1="790" y1="120" x2="1148" y2="120" stroke="#1E293B" stroke-width="1"/>
+      <line x1="790" y1="156" x2="1148" y2="156" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 6"/>
+
+      <!-- Secondary Harmonic Wave -->
+      <path class="wave-secondary"
+            d="M 796 122 Q 828 96, 860 122 T 924 122 T 988 122 T 1052 122 T 1116 122 T 1148 122"
+            fill="none" stroke="#38BDAE" stroke-width="1.5" opacity="0.55"/>
+
+      <!-- Primary EMG / Sensor Telemetry Wave -->
+      <path id="emgTrace" class="wave-primary"
+            d="M 796 120 L 826 120 L 838 102 L 848 144 L 860 80 L 872 156 L 884 110 L 896 120 L 946 120 L 958 92 L 970 150 L 982 76 L 994 158 L 1006 106 L 1018 120 L 1066 120 L 1078 96 L 1090 142 L 1102 86 L 1114 148 L 1126 114 L 1144 120"
+            fill="none" stroke="url(#waveGrad1)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Traveling Signal Node -->
+      <circle r="4" fill="#F8FAFC">
+        <animateMotion dur="4.2s" repeatCount="indefinite"
+          path="M 796 120 L 826 120 L 838 102 L 848 144 L 860 80 L 872 156 L 884 110 L 896 120 L 946 120 L 958 92 L 970 150 L 982 76 L 994 158 L 1006 106 L 1018 120 L 1066 120 L 1078 96 L 1090 142 L 1102 86 L 1114 148 L 1126 114 L 1144 120"/>
+      </circle>
+      <circle r="8" fill="#38BDAE" opacity="0.35">
+        <animateMotion dur="4.2s" repeatCount="indefinite"
+          path="M 796 120 L 826 120 L 838 102 L 848 144 L 860 80 L 872 156 L 884 110 L 896 120 L 946 120 L 958 92 L 970 150 L 982 76 L 994 158 L 1006 106 L 1018 120 L 1066 120 L 1078 96 L 1090 142 L 1102 86 L 1114 148 L 1126 114 L 1144 120"/>
+      </circle>
+    </g>
+
+    <text x="808" y="58" class="mono" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.6">
+      SIGNAL → MODEL → PRODUCT
+    </text>
+    <circle cx="1126" cy="54" r="3.5" fill="#70A5FD">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="808" y="188" class="mono" font-size="10.5" fill="#94A3B8" letter-spacing="0.8">
+      EMG · IOT TELEMETRY · 1D-CNN · FULL-STACK
+    </text>
+
+    <!-- Bottom 4-Pillar Architectural Strip -->
+    <rect x="52" y="224" width="262" height="66" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#1E293B" stroke-width="1"/>
+    <text x="68" y="248" class="mono" font-size="10.5" font-weight="700" fill="#70A5FD" letter-spacing="1.6">APPLIED AI &amp; R&amp;D</text>
+    <text x="68" y="272" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">EMG-to-Speech · CV · LLMs</text>
+
+    <rect x="330" y="224" width="262" height="66" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#1E293B" stroke-width="1"/>
+    <text x="346" y="248" class="mono" font-size="10.5" font-weight="700" fill="#38BDAE" letter-spacing="1.6">INNOVATION &amp; IP</text>
+    <text x="346" y="272" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">Smart Agro · SensaStim · IEEE</text>
+
+    <rect x="608" y="224" width="262" height="66" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#1E293B" stroke-width="1"/>
+    <text x="624" y="248" class="mono" font-size="10.5" font-weight="700" fill="#BF91F3" letter-spacing="1.6">FULL-STACK &amp; MOBILE</text>
+    <text x="624" y="272" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">Next.js · FastAPI · Kotlin · Flutter</text>
+
+    <rect x="886" y="224" width="262" height="66" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#1E293B" stroke-width="1"/>
+    <text x="902" y="248" class="mono" font-size="10.5" font-weight="700" fill="#D36B4D" letter-spacing="1.6">EMBEDDED &amp; IOT</text>
+    <text x="902" y="272" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">ESP32 · SentinelX · NeuroStep</text>
+  </g>
+
+  <!-- Crisp Outer Hairline Border -->
+  <rect x="1" y="1" width="1198" height="318" rx="16" fill="none" stroke="#263042" stroke-width="1.5"/>
+</svg>
