@@ -130,12 +130,12 @@ class KebaDanielJ:
 
 | Project | Architecture & Highlights | Status |
 |:--|:--|:--|
-| **🧠 EMG-to-Speech Hybrid Decoder**<br/><sub>`Python` · `1D-CNN` · `Transformer` · `Federated Learning` · `DP` · `Streamlit` · `TTS`</sub> | Entropy-regularized self-calibrating pipeline decoding facial EMG time-series signals into live text-to-speech with privacy-preserving training concepts | `R&D Prototype` |
-| **🌡️ Smart Agro Dual-Mode Cooling**<br/><sub>`Python` · `ESP8266` · `ML` · `Peltier` · `Solar-Battery` · `Cloud IoT`</sub> | Predictive spoilage monitoring paired with dual-mode thermoelectric cooling and hybrid solar-battery power; reported/targeted **~35% spoilage reduction** | `Patent Pending · 2025` |
-| **🛡️ SentinelX — Industrial Wearable**<br/><sub>`ESP32-C3` · `Grove Gas` · `MAX30102` · `ADXL345` · `OLED` · `Firebase`</sub> | Multi-modal worker safety unit fusing gas (`CO, NO2, VOCs, Ethanol`), HR/SpO2, and motion telemetry with on-device alerts & confidence-based hazard forecasting | `Hardware Prototype` |
-| **🦶 NeuroStep — Smart Rehab Insole**<br/><sub>`ESP32` · `5× FSR402` · `GPIO 27 Haptics` · `LiPo/TP4056` · `Firebase` · `React`</sub> | Closed-loop gait monitoring insole exploring bilateral centre-of-pressure symmetry, Mahalanobis instability detection, and predictive haptic feedback | `Hardware Prototype` |
-| **🔐 Hybrid AI + Blockchain Verification**<br/><sub>`AI OCR` · `Soulbound Tokens` · `Smart Contracts` · `IPFS / Filecoin / Arweave` · `QR`</sub> | Dual-mode credential anti-fraud system: AI forgery checks on legacy certificates + tamper-evident on-chain issuance and revocation for new credentials | `Final-Year Architecture` |
-| **🩺 SensaStim TENS Neuro-Assist**<br/><sub>`IoT` · `Biomedical Sensors` · `TENS Stimulation`</sub> | Wearable neuro-assist concept combining physiological sensing with controlled transcutaneous electrical nerve stimulation | `Patent Ongoing · 2025` |
+| **🧠 EMG-to-Speech Hybrid Decoder**<br/><sub>`Python` · `1D-CNN` · `Transformer` · `Federated Learning` · `DP` · `Streamlit` · `TTS`</sub> | Entropy-regularized self-calibrating pipeline decoding facial EMG time-series signals into live text-to-speech with privacy-preserving training concepts | **R&D Prototype** |
+| **🌡️ Smart Agro Dual-Mode Cooling**<br/><sub>`Python` · `ESP8266` · `ML` · `Peltier` · `Solar-Battery` · `Cloud IoT`</sub> | Predictive spoilage monitoring paired with dual-mode thermoelectric cooling and hybrid solar-battery power; reported/targeted **~35% spoilage reduction** | **Patent Pending**<br/><sub>2025</sub> |
+| **🛡️ SentinelX — Industrial Wearable**<br/><sub>`ESP32-C3` · `Grove Gas` · `MAX30102` · `ADXL345` · `OLED` · `Firebase`</sub> | Multi-modal worker safety unit fusing gas (`CO, NO2, VOCs, Ethanol`), HR/SpO2, and motion telemetry with on-device alerts & confidence-based hazard forecasting | **Hardware Prototype** |
+| **🦶 NeuroStep — Smart Rehab Insole**<br/><sub>`ESP32` · `5× FSR402` · `GPIO 27 Haptics` · `LiPo/TP4056` · `Firebase` · `React`</sub> | Closed-loop gait monitoring insole exploring bilateral centre-of-pressure symmetry, Mahalanobis instability detection, and predictive haptic feedback | **Hardware Prototype** |
+| **🔐 Hybrid AI + Blockchain Verification**<br/><sub>`AI OCR` · `Soulbound Tokens` · `Smart Contracts` · `IPFS / Filecoin / Arweave` · `QR`</sub> | Dual-mode credential anti-fraud system: AI forgery checks on legacy certificates + tamper-evident on-chain issuance and revocation for new credentials | **Final-Year Architecture** |
+| **🩺 SensaStim TENS Neuro-Assist**<br/><sub>`IoT` · `Biomedical Sensors` · `TENS Stimulation`</sub> | Wearable neuro-assist concept combining physiological sensing with controlled transcutaneous electrical nerve stimulation | **Patent Ongoing**<br/><sub>2025</sub> |
 
 ### 💻 Full-Stack, Mobile & Shipped Web
 
@@ -184,7 +184,8 @@ class KebaDanielJ:
 
 <div align="center">
 
-<sub>**LANGUAGES**</sub><br/>
+**💻 Languages**
+
 ![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
@@ -194,8 +195,8 @@ class KebaDanielJ:
 ![C++](https://img.shields.io/badge/C++-161B22?style=for-the-badge&logo=cplusplus&logoColor=00599C)
 ![SQL](https://img.shields.io/badge/SQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1)
 
-<br/>
-<sub>**AI, ML & DATA**</sub><br/>
+**🤖 AI, ML & Data**
+
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-161B22?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
 ![Keras](https://img.shields.io/badge/Keras-161B22?style=for-the-badge&logo=keras&logoColor=D00000)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-161B22?style=for-the-badge&logo=scikit-learn&logoColor=F7931E)
@@ -204,8 +205,8 @@ class KebaDanielJ:
 ![MLflow](https://img.shields.io/badge/MLflow-161B22?style=for-the-badge&logo=mlflow&logoColor=0194E2)
 ![Streamlit](https://img.shields.io/badge/Streamlit-161B22?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
 
-<br/>
-<sub>**WEB, MOBILE & 3D**</sub><br/>
+**🌐 Web, Mobile & 3D**
+
 ![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-161B22?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
@@ -217,8 +218,8 @@ class KebaDanielJ:
 ![Android](https://img.shields.io/badge/Android-161B22?style=for-the-badge&logo=android&logoColor=3DDC84)
 ![Three.js](https://img.shields.io/badge/Three.js-161B22?style=for-the-badge&logo=threedotjs&logoColor=FFFFFF)
 
-<br/>
-<sub>**DATABASES, CLOUD & DEVOPS**</sub><br/>
+**🗄️ Databases, Cloud & DevOps**
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1)
 ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=47A248)
 ![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1)
@@ -230,8 +231,8 @@ class KebaDanielJ:
 ![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED)
 ![Vercel](https://img.shields.io/badge/Vercel-161B22?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
 
-<br/>
-<sub>**EMBEDDED, IOT & TOOLING**</sub><br/>
+**📡 Embedded, IoT & Tooling**
+
 ![ESP32 / ESP8266](https://img.shields.io/badge/ESP32_%2F_ESP8266-161B22?style=for-the-badge&logo=espressif&logoColor=E7352C)
 ![Arduino](https://img.shields.io/badge/Arduino-161B22?style=for-the-badge&logo=arduino&logoColor=00878F)
 ![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
