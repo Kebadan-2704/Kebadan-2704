@@ -54,10 +54,10 @@ class KebaDanielJ:
 ## 💼 Experience
 
 <details open>
-<summary><b>🏢 Verticurl</b> &nbsp;—&nbsp; <i>Associate Engineer</i> &nbsp;|&nbsp; <code>Jun 2026 – Present</code> &nbsp;|&nbsp; Coimbatore (On-site)</summary>
+<summary><b>🏢 Verticurl</b> &nbsp;—&nbsp; <i>Associate Engineer - Technology</i> &nbsp;|&nbsp; <code>Jun 2026 – Present</code> &nbsp;|&nbsp; Coimbatore (On-site)</summary>
 <br/>
 
-- Full-time **Associate Engineer** role following B.Tech graduation in Artificial Intelligence & Data Science.
+- Full-time **Associate Engineer - Technology** at Verticurl (WPP), contributing to enterprise web engineering, platform integration, and quality assurance workflows following B.Tech graduation in AI & Data Science.
 
 </details>
 
@@ -73,7 +73,7 @@ class KebaDanielJ:
 </details>
 
 <details>
-<summary><b>🌱 Bhumisoil</b> &nbsp;—&nbsp; <i>Data Scientist Intern</i> &nbsp;|&nbsp; <code>Sep 2025 – Dec 2025</code> &nbsp;|&nbsp; Remote</summary>
+<summary><b>🌱 Bhumi Soul (Bhumisoil)</b> &nbsp;—&nbsp; <i>Data Scientist Intern</i> &nbsp;|&nbsp; <code>Sep 2025 – Dec 2025</code> &nbsp;|&nbsp; Remote</summary>
 <br/>
 
 <sub>`Python` &nbsp;·&nbsp; `Scikit-learn` &nbsp;·&nbsp; `Pandas` &nbsp;·&nbsp; `Machine Learning` &nbsp;·&nbsp; `Agri-Tech`</sub>
@@ -90,7 +90,7 @@ class KebaDanielJ:
 
 <sub>`Python` &nbsp;·&nbsp; `Scikit-learn` &nbsp;·&nbsp; `Streamlit` &nbsp;·&nbsp; `Recommendation Systems` &nbsp;·&nbsp; `LLM APIs` &nbsp;·&nbsp; `NEP 2020`</sub>
 
-- Built **SkillRadar**, a Python/Scikit-learn course recommendation engine aligned with India's NEP 2020 framework across 120+ student survey responses and structured domain scoring.
+- Built **SkillRadar**, an NEP 2020-aligned Python/Scikit-learn recommendation engine across 25 assessment questions, 200 balanced training records, and 5 core technical domains.
 - Designed REST endpoints (`GET /questions`, `POST /recommend`) and interactive **Streamlit** dashboards translating ML match percentages for non-technical users.
 - Explored multi-provider LLM integrations (OpenAI, Gemini, DeepSeek, LLaMA 3) and shipped the end-to-end prototype within a 2-month internship.
 
@@ -130,7 +130,7 @@ class KebaDanielJ:
 | **🧠 EMG-to-Speech Hybrid Decoder**<br/><sub>`Python` · `1D-CNN` · `Transformer` · `Federated Learning` · `DP` · `Streamlit` · `TTS`</sub> | Entropy-regularized self-calibrating pipeline decoding facial EMG time-series signals into live text-to-speech with privacy-preserving training concepts | **R&D Prototype** |
 | **🌡️ Smart Agro Dual-Mode Cooling**<br/><sub>`Python` · `ESP8266` · `ML` · `Peltier` · `Solar-Battery` · `Cloud IoT`</sub> | Predictive spoilage monitoring paired with dual-mode thermoelectric cooling and hybrid solar-battery power; reported/targeted **~35% spoilage reduction** | **Patent Pending**<br/><sub>2025</sub> |
 | **🛡️ SentinelX — Industrial Wearable**<br/><sub>`ESP32-C3` · `Grove Gas` · `MAX30102` · `ADXL345` · `OLED` · `Firebase`</sub> | Multi-modal worker safety unit fusing gas (`CO, NO2, VOCs, Ethanol`), HR/SpO2, and motion telemetry with on-device alerts & confidence-based hazard forecasting · [Repo ↗](https://github.com/Kebadan-2704/Sentinelx) | **Hardware Prototype** |
-| **🦶 NeuroStep — Smart Rehab Insole**<br/><sub>`ESP32` · `5× FSR402` · `GPIO 27 Haptics` · `LiPo/TP4056` · `Firebase` · `React`</sub> | Closed-loop gait monitoring insole exploring bilateral centre-of-pressure symmetry, Mahalanobis instability detection, and predictive haptic feedback · [Repo ↗](https://github.com/Kebadan-2704/Nureo-Step) · [Live ↗](https://nureo-step.vercel.app) | **Hardware Prototype** |
+| **🦶 NeuroStep — Smart Rehab Insole**<br/><sub>`ESP32` · `5× FSR402` · `GPIO 27 Haptics` · `LiPo/TP4056` · `Firebase` · `React`</sub> | Closed-loop gait monitoring insole exploring bilateral centre-of-pressure symmetry, Mahalanobis instability detection, and predictive haptic feedback · [Repo ↗](https://github.com/Kebadan-2704/NeuroStep) · [Live ↗](https://nureo-step.vercel.app) | **Hardware Prototype** |
 | **🔐 Hybrid AI + Blockchain Verification**<br/><sub>`AI OCR` · `Soulbound Tokens` · `Smart Contracts` · `IPFS / Filecoin / Arweave` · `QR`</sub> | Dual-mode credential anti-fraud system: AI forgery checks on legacy certificates + tamper-evident on-chain issuance and revocation for new credentials | **Final-Year Architecture** |
 | **🩺 SensaStim TENS Neuro-Assist**<br/><sub>`IoT` · `Biomedical Sensors` · `TENS Stimulation`</sub> | Wearable neuro-assist concept combining physiological sensing with controlled transcutaneous electrical nerve stimulation | **Patent Ongoing**<br/><sub>2025</sub> |
 
@@ -162,7 +162,7 @@ class KebaDanielJ:
 <summary><b>📂 Additional Builds, Hardware Labs & Automation Systems</b></summary>
 <br/>
 
-- **MedAssist AI — Multi-Agent Medical RAG** (`Python · Multi-Agent RAG · Streamlit`) — LLM-powered medical knowledge assistant with multi-agent retrieval pipeline · [Repo ↗](https://github.com/Kebadan-2704/A-New-Project)
+- **MedAssist AI — Multi-Agent Medical RAG** (`Python · Corrective RAG · Gemini 2.0 Flash · ChromaDB · Streamlit`) — 4-agent medical assistant (Medical Q&A, Symptom Analyzer, Drug Interaction, Emergency Triage) with PII redaction and citation guardrails · [Repo ↗](https://github.com/Kebadan-2704/medassist-ai-rag)
 - **Tri-Vent Smart Storage System** (`React · TypeScript · Vite · Multimodal AI`) — Multi-zone food cold-storage monitoring dashboard with independent microclimate zones · [Repo ↗](https://github.com/Kebadan-2704/tri-vent-smart-storage-dashboard)
 - **Plant Disease Detection via ML** (`Python · TensorFlow · OpenCV · CNN`) — Automated leaf-disease image classification workflow associated with a 2025 IEEE paper submission · [Repo ↗](https://github.com/Kebadan-2704/Mini-Project)
 - **Smart Safety Helmet** (`ESP8266 · MPU6050 · FastAPI · Firebase · Twilio`) — Impact/abnormal-motion detection system with automated emergency alerts · [Repo ↗](https://github.com/Kebadan-2704/Helmet-guard) · [Live ↗](https://helmet-guard.vercel.app)
@@ -263,7 +263,7 @@ class KebaDanielJ:
 | ☁️ **Cloud** | **AWS Basics & Google Cloud Foundations** | AWS (2025) · NPTEL / Google Cloud (2024) |
 | 🌐 **Networking & IoT** | **Computer Networks & IoT Certifications** | SWAYAM-NPTEL · 2025 |
 | 🐍 **Foundations** | **Python & C++ Certification** | Kaggle · 2023 |
-| 🤝 **Leadership** | **Department Spiritual Coordinator** | ATOM · Karunya Institute · 2025–Present |
+| 🤝 **Leadership** | **Department Spiritual Coordinator** | ATOM · Karunya Institute · 2025–May 2026 |
 
 <br/>
 
