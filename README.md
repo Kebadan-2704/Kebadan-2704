@@ -12,7 +12,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=58A6FF&center=true&vCenter=true&random=false&width=780&height=46&lines=Full-Stack+%26+Applied+AI+Engineer+%C2%B7+Verticurl+(WPP);TypeScript+%C2%B7+React+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+Python+%C2%B7+FastAPI+%C2%B7+LLMs+%26+RAG;3x+Adobe+Certified+(Marketo%2C+Workfront+%26+Fusion)+%C2%B7+2x+Patent-Filed;MedAssist+AI+%C2%B7+EMG-to-Speech+%C2%B7+SentinelX+%C2%B7+NeuroStep+%C2%B7+SkillRadar)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&pause=1100&color=58A6FF&center=true&vCenter=true&random=false&width=760&height=42&lines=Full-Stack+%26+Applied+AI+Engineer+%C2%B7+Verticurl+(WPP);TypeScript+%C2%B7+React+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+Python+%C2%B7+FastAPI+%C2%B7+LLMs+%26+RAG;3x+Adobe+Certified+(Marketo%2C+Workfront+%26+Fusion)+%C2%B7+2x+Patent-Filed;MedAssist+AI+%C2%B7+EMG-to-Speech+%C2%B7+SentinelX+%C2%B7+NeuroStep+%C2%B7+SkillRadar)](https://git.io/typing-svg)
 
 </div>
 
@@ -29,12 +29,18 @@ class KebaDanielJ:
     role = "Associate Engineer @ Verticurl (WPP)"
     location = "Coimbatore, Tamil Nadu, India"
     degree = "B.Tech AI & Data Science (2022–2026)"
-    certifications = ["Adobe Marketo Engage", "Workfront Core", "Workfront Fusion"]
-    patents_and_pubs = ["2x Patent-Filed (AIoT)", "IEEE Submitted"]
+    adobe_certs = [
+        "Marketo Engage Business Practitioner",
+        "Workfront Core & Fusion Developer",
+    ]
+    ip_and_pubs = [
+        "2x Patent-Filed (AIoT)",
+        "IEEE Submitted",
+    ]
     focus = [
-        "Full-Stack Web & React Native (TypeScript, Next.js, Node, FastAPI)",
-        "Applied AI, LLMs, Corrective RAG & MLOps (Python, PyTorch)",
-        "Enterprise MarTech & Embedded AIoT Systems",
+        "Full-Stack (TS, React, Next, RN, FastAPI)",
+        "Applied AI, LLMs, RAG & PyTorch MLOps",
+        "Enterprise MarTech & Embedded AIoT",
     ]
 
     @staticmethod
@@ -58,7 +64,7 @@ class KebaDanielJ:
 <summary><b>🏢 Verticurl (WPP)</b> &nbsp;—&nbsp; <i>Associate Engineer - Technology</i> &nbsp;|&nbsp; <code>Jun 2026 – Present</code> &nbsp;|&nbsp; Coimbatore (On-site)</summary>
 <br/>
 
-<sub>`TypeScript` &nbsp;·&nbsp; `React` &nbsp;·&nbsp; `Adobe Marketo Engage` &nbsp;·&nbsp; `Adobe Workfront Core &amp; Fusion` &nbsp;·&nbsp; `REST APIs`</sub>
+<sub>`TypeScript` &nbsp;·&nbsp; `React` &nbsp;·&nbsp; `Adobe Marketo Engage` &nbsp;·&nbsp; `Adobe Workfront Core & Fusion` &nbsp;·&nbsp; `REST APIs`</sub>
 
 - Engineering enterprise MarTech web components, REST API integrations, and cross-browser QA verification workflows across **TypeScript**, **React**, and **Adobe Marketo Engage / Workfront** ecosystems at Verticurl (WPP / WPP Enterprise Solutions).
 - Certified **3x Adobe (Marketo Engage, Workfront Core &amp; Workfront Fusion Developer)** supporting enterprise delivery reliability and sprint execution.
@@ -293,7 +299,7 @@ class KebaDanielJ:
 | Degree | Institution | Period | Focus |
 |:--|:--|:--:|:--:|
 | **B.Tech — Artificial Intelligence & Data Science** | Karunya Institute of Technology and Sciences | 2022–2026 | Deep Learning, NLP, Full-Stack Systems &amp; AIoT |
-| **Higher Secondary &amp; Secondary (XII / X)** | Lisieux Matric Hr. Sec. School, Coimbatore | 2020–2022 | Computer Science &amp; Mathematics |
+| **Higher Secondary (XII / X)** | Lisieux Matric Hr. Sec. School, Coimbatore | 2020–2022 | Computer Science &amp; Mathematics |
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
