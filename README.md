@@ -47,7 +47,7 @@ class KebaDanielJ:
 
 <br clear="right"/>
 
-> I'm an **Associate Engineer at Verticurl** and B.Tech **AI & Data Science** graduate (2026) from Coimbatore, Tamil Nadu. I design and ship end-to-end systems bridging **applied machine learning**, **full-stack & mobile engineering**, and **embedded IoT hardware**—from facial EMG speech decoders and multi-sensor safety wearables to production web platforms and business automation under **OFFSCRIPT SOLUTION**.
+> I'm an **Associate Engineer - Technology at Verticurl (WPP)**, **3x Adobe Certified** (`Marketo Engage` & `Workfront`), and B.Tech **AI & Data Science** graduate (2026) from Coimbatore, India. I engineer end-to-end systems bridging **applied machine learning**, **full-stack & mobile platforms**, and **embedded IoT hardware** alongside studio builds under **OFFSCRIPT SOLUTION**.
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -57,7 +57,8 @@ class KebaDanielJ:
 <summary><b>🏢 Verticurl</b> &nbsp;—&nbsp; <i>Associate Engineer - Technology</i> &nbsp;|&nbsp; <code>Jun 2026 – Present</code> &nbsp;|&nbsp; Coimbatore (On-site)</summary>
 <br/>
 
-- Full-time **Associate Engineer - Technology** at Verticurl (WPP), contributing to enterprise web engineering, platform integration, and quality assurance workflows following B.Tech graduation in AI & Data Science.
+- Engineering enterprise web components, REST API integrations, and cross-browser QA verification workflows across **TypeScript**, **React**, and **Adobe Marketo Engage / Workfront** ecosystems.
+- Collaborating with cross-functional delivery teams at Verticurl (WPP) to maintain production reliability and timely sprint execution.
 
 </details>
 
