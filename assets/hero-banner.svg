@@ -87,15 +87,15 @@
       <animate attributeName="opacity" values="0.75;0" dur="2.2s" repeatCount="indefinite"/>
     </circle>
     <text x="76" y="53" class="mono" font-size="11.5" font-weight="600" fill="#38BDAE" letter-spacing="2">
-      COIMBATORE, INDIA  ·  ASSOCIATE ENGINEER @ VERTICURL
+      COIMBATORE, INDIA  ·  ASSOCIATE ENGINEER @ VERTICURL (WPP)
     </text>
 
     <!-- Hero Display Typography -->
     <text x="52" y="118" class="sans" font-size="52" font-weight="800" fill="#F8FAFC" letter-spacing="-1.2">
       Keba Daniel J
     </text>
-    <text x="54" y="154" class="sans" font-size="19.5" font-weight="500" fill="#CBD5E1" letter-spacing="0.2">
-      AI &amp; Data Science Engineer  ·  Full-Stack &amp; Mobile Builder  ·  Embedded IoT
+    <text x="54" y="154" class="sans" font-size="19" font-weight="500" fill="#CBD5E1" letter-spacing="0.2">
+      Full-Stack &amp; Applied AI Engineer  ·  3x Adobe Certified  ·  2x Patent-Filed
     </text>
     <text x="54" y="184" class="mono" font-size="13.5" font-weight="500" fill="#70A5FD" letter-spacing="0.4">
       @Kebadan-2704  ·  B.Tech AI &amp; DS (2022–2026)  ·  OFFSCRIPT SOLUTION
@@ -144,7 +144,7 @@
     <!-- Bottom 4-Pillar Architectural Strip -->
     <rect x="52" y="224" width="262" height="66" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#1E293B" stroke-width="1"/>
     <text x="68" y="248" class="mono" font-size="10.5" font-weight="700" fill="#70A5FD" letter-spacing="1.6">APPLIED AI &amp; R&amp;D</text>
-    <text x="68" y="272" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">EMG-to-Speech · CV · LLMs</text>
+    <text x="68" y="272" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">LLMs · RAG · PyTorch · CV</text>
 
     <rect x="330" y="224" width="262" height="66" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#1E293B" stroke-width="1"/>
     <text x="346" y="248" class="mono" font-size="10.5" font-weight="700" fill="#38BDAE" letter-spacing="1.6">INNOVATION &amp; IP</text>
@@ -152,7 +152,7 @@
 
     <rect x="608" y="224" width="262" height="66" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#1E293B" stroke-width="1"/>
     <text x="624" y="248" class="mono" font-size="10.5" font-weight="700" fill="#BF91F3" letter-spacing="1.6">FULL-STACK &amp; MOBILE</text>
-    <text x="624" y="272" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">Next.js · FastAPI · Kotlin · Flutter</text>
+    <text x="624" y="272" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">React · Next.js · FastAPI · RN</text>
 
     <rect x="886" y="224" width="262" height="66" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#1E293B" stroke-width="1"/>
     <text x="902" y="248" class="mono" font-size="10.5" font-weight="700" fill="#D36B4D" letter-spacing="1.6">EMBEDDED &amp; IOT</text>

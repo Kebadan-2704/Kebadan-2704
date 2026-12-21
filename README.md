@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" width="100%" alt="Keba Daniel J — AI & Data Science Engineer, Full-Stack & Embedded IoT Builder"/>
+<img src="./assets/hero-banner.svg" width="100%" alt="Keba Daniel J — Full-Stack & Applied AI Engineer, 3x Adobe Certified, 2x Patent-Filed"/>
 
 <br/><br/>
 
@@ -12,7 +12,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=58A6FF&center=true&vCenter=true&random=false&width=740&height=46&lines=Associate+Engineer+%40+Verticurl+%C2%B7+B.Tech+AI+%26+DS+(2026);Applied+AI+%C2%B7+Full-Stack+Web+%26+React+Native+%C2%B7+Embedded+IoT;EMG-to-Speech+%C2%B7+SentinelX+%C2%B7+NeuroStep+%C2%B7+SkillRadar;Build+with+purpose.+Innovate+with+integrity.+Ship+with+precision.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=58A6FF&center=true&vCenter=true&random=false&width=780&height=46&lines=Full-Stack+%26+Applied+AI+Engineer+%C2%B7+Verticurl+(WPP);TypeScript+%C2%B7+React+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+Python+%C2%B7+FastAPI+%C2%B7+LLMs+%26+RAG;3x+Adobe+Certified+(Marketo%2C+Workfront+%26+Fusion)+%C2%B7+2x+Patent-Filed;MedAssist+AI+%C2%B7+EMG-to-Speech+%C2%B7+SentinelX+%C2%B7+NeuroStep+%C2%B7+SkillRadar)](https://git.io/typing-svg)
 
 </div>
 
@@ -26,15 +26,16 @@
 class KebaDanielJ:
     name = "Keba Daniel J"
     handle = "@Kebadan-2704"
+    role = "Associate Engineer @ Verticurl (WPP)"
     location = "Coimbatore, Tamil Nadu, India"
     degree = "B.Tech AI & Data Science (2022–2026)"
-    college = "Karunya Inst. of Tech & Sciences"
+    certifications = ["Adobe Marketo Engage", "Workfront Core", "Workfront Fusion"]
+    patents_and_pubs = ["2x Patent-Filed (AIoT)", "IEEE Submitted"]
     focus = [
-        "Applied AI, Deep Learning & LLMs",
-        "Full-Stack Web & Native/Cross Mobile",
-        "Embedded IoT & Edge Telemetry",
+        "Full-Stack Web & React Native (TypeScript, Next.js, Node, FastAPI)",
+        "Applied AI, LLMs, Corrective RAG & MLOps (Python, PyTorch)",
+        "Enterprise MarTech & Embedded AIoT Systems",
     ]
-    studio = "OFFSCRIPT SOLUTION"
 
     @staticmethod
     def motto() -> str:
@@ -47,18 +48,20 @@ class KebaDanielJ:
 
 <br clear="right"/>
 
-> I'm an **Associate Engineer - Technology at Verticurl (WPP)**, **3x Adobe Certified** (`Marketo Engage` & `Workfront`), and B.Tech **AI & Data Science** graduate (2026) from Coimbatore, India. I engineer end-to-end systems bridging **applied machine learning**, **full-stack & mobile platforms**, and **embedded IoT hardware** alongside studio builds under **OFFSCRIPT SOLUTION**.
+> **Full-Stack & Applied AI Engineer** · Associate Engineer - Technology at **Verticurl (WPP)** · **3x Adobe Certified** (`Marketo Engage`, `Workfront Core & Fusion`) · **2x Patent-Filed** · **IEEE Submitted**. Building production web and mobile platforms (`TypeScript`, `React`, `Next.js`, `React Native`, `Node.js`, `FastAPI`), multi-agent **RAG / LLM** systems (`Python`, `PyTorch`, `TensorFlow`), and **embedded AIoT** hardware prototypes.
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 💼 Experience
 
 <details open>
-<summary><b>🏢 Verticurl</b> &nbsp;—&nbsp; <i>Associate Engineer - Technology</i> &nbsp;|&nbsp; <code>Jun 2026 – Present</code> &nbsp;|&nbsp; Coimbatore (On-site)</summary>
+<summary><b>🏢 Verticurl (WPP)</b> &nbsp;—&nbsp; <i>Associate Engineer - Technology</i> &nbsp;|&nbsp; <code>Jun 2026 – Present</code> &nbsp;|&nbsp; Coimbatore (On-site)</summary>
 <br/>
 
-- Engineering enterprise web components, REST API integrations, and cross-browser QA verification workflows across **TypeScript**, **React**, and **Adobe Marketo Engage / Workfront** ecosystems.
-- Collaborating with cross-functional delivery teams at Verticurl (WPP) to maintain production reliability and timely sprint execution.
+<sub>`TypeScript` &nbsp;·&nbsp; `React` &nbsp;·&nbsp; `Adobe Marketo Engage` &nbsp;·&nbsp; `Adobe Workfront Core &amp; Fusion` &nbsp;·&nbsp; `REST APIs`</sub>
+
+- Engineering enterprise MarTech web components, REST API integrations, and cross-browser QA verification workflows across **TypeScript**, **React**, and **Adobe Marketo Engage / Workfront** ecosystems at Verticurl (WPP / WPP Enterprise Solutions).
+- Certified **3x Adobe (Marketo Engage, Workfront Core &amp; Workfront Fusion Developer)** supporting enterprise delivery reliability and sprint execution.
 
 </details>
 
@@ -68,7 +71,7 @@ class KebaDanielJ:
 
 <sub>`React Native` &nbsp;·&nbsp; `React` &nbsp;·&nbsp; `Vite` &nbsp;·&nbsp; `Node.js` &nbsp;·&nbsp; `Express` &nbsp;·&nbsp; `Fastify` &nbsp;·&nbsp; `Prisma` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `Supabase`</sub>
 
-- Engineered interconnected Customer, Rider/Delivery, and Warehouse platforms utilizing **React Native** and Progressive Web App (PWA) architectures.
+- Engineered 3 interconnected Customer, Rider/Delivery, and Warehouse platforms utilizing **React Native** and Progressive Web App (PWA) architectures.
 - Architected backend services with **Node.js**, **Express**, **Fastify**, and **PostgreSQL / Prisma** to synchronize logistics, authentication, garment lifecycle tracking (`GarmentInstance`, `Reservation`, `LaundryWorkflow`), and inventory telemetry.
 
 </details>
@@ -110,7 +113,7 @@ class KebaDanielJ:
 </details>
 
 <details>
-<summary><b>⚡ OFFSCRIPT SOLUTION</b> &nbsp;—&nbsp; <i>Independent Full-Stack &amp; AI Product Builder</i> &nbsp;|&nbsp; <code>2026</code> &nbsp;|&nbsp; Freelance &amp; Studio</summary>
+<summary><b>⚡ OFFSCRIPT SOLUTION</b> &nbsp;—&nbsp; <i>Independent Full-Stack &amp; AI Product Builder</i> &nbsp;|&nbsp; <code>Jan 2026 – May 2026</code> &nbsp;|&nbsp; Freelance &amp; Remote</summary>
 <br/>
 
 <sub>`Next.js` &nbsp;·&nbsp; `React` &nbsp;·&nbsp; `TypeScript` &nbsp;·&nbsp; `Tailwind CSS` &nbsp;·&nbsp; `Three.js` &nbsp;·&nbsp; `GSAP` &nbsp;·&nbsp; `Automation`</sub>
@@ -128,6 +131,7 @@ class KebaDanielJ:
 
 | Project | Architecture & Highlights | Status |
 |:--|:--|:--|
+| **🏥 MedAssist AI — Multi-Agent Medical RAG**<br/><sub>`Python` · `Corrective RAG` · `Gemini 2.0 Flash` · `ChromaDB` · `Streamlit`</sub> | 4-agent medical assistant (Medical Q&A, Symptom Analyzer, Drug Interaction, Emergency Triage) with PII redaction and citation guardrails · [Repo ↗](https://github.com/Kebadan-2704/medassist-ai-rag) | **Open Source** |
 | **🧠 EMG-to-Speech Hybrid Decoder**<br/><sub>`Python` · `1D-CNN` · `Transformer` · `Federated Learning` · `DP` · `Streamlit` · `TTS`</sub> | Entropy-regularized self-calibrating pipeline decoding facial EMG time-series signals into live text-to-speech with privacy-preserving training concepts | **R&D Prototype** |
 | **🌡️ Smart Agro Dual-Mode Cooling**<br/><sub>`Python` · `ESP8266` · `ML` · `Peltier` · `Solar-Battery` · `Cloud IoT`</sub> | Predictive spoilage monitoring paired with dual-mode thermoelectric cooling and hybrid solar-battery power; reported/targeted **~35% spoilage reduction** | **Patent Pending**<br/><sub>2025</sub> |
 | **🛡️ SentinelX — Industrial Wearable**<br/><sub>`ESP32-C3` · `Grove Gas` · `MAX30102` · `ADXL345` · `OLED` · `Firebase`</sub> | Multi-modal worker safety unit fusing gas (`CO, NO2, VOCs, Ethanol`), HR/SpO2, and motion telemetry with on-device alerts & confidence-based hazard forecasting · [Repo ↗](https://github.com/Kebadan-2704/Sentinelx) | **Hardware Prototype** |
@@ -163,7 +167,6 @@ class KebaDanielJ:
 <summary><b>📂 Additional Builds, Hardware Labs & Automation Systems</b></summary>
 <br/>
 
-- **MedAssist AI — Multi-Agent Medical RAG** (`Python · Corrective RAG · Gemini 2.0 Flash · ChromaDB · Streamlit`) — 4-agent medical assistant (Medical Q&A, Symptom Analyzer, Drug Interaction, Emergency Triage) with PII redaction and citation guardrails · [Repo ↗](https://github.com/Kebadan-2704/medassist-ai-rag)
 - **Tri-Vent Smart Storage System** (`React · TypeScript · Vite · Multimodal AI`) — Multi-zone food cold-storage monitoring dashboard with independent microclimate zones · [Repo ↗](https://github.com/Kebadan-2704/tri-vent-smart-storage-dashboard)
 - **Plant Disease Detection via ML** (`Python · TensorFlow · OpenCV · CNN`) — Automated leaf-disease image classification workflow associated with a 2025 IEEE paper submission · [Repo ↗](https://github.com/Kebadan-2704/Mini-Project)
 - **Smart Safety Helmet** (`ESP8266 · MPU6050 · FastAPI · Firebase · Twilio`) — Impact/abnormal-motion detection system with automated emergency alerts · [Repo ↗](https://github.com/Kebadan-2704/Helmet-guard) · [Live ↗](https://helmet-guard.vercel.app)
@@ -287,11 +290,10 @@ class KebaDanielJ:
 
 ## 🎓 Education
 
-| Degree | Institution | Period | Score |
+| Degree | Institution | Period | Focus |
 |:--|:--|:--:|:--:|
-| **B.Tech — Artificial Intelligence & Data Science** | Karunya Institute of Technology and Sciences | 2022–2026 | 7.2 / 10.0 CGPA |
-| **Senior Secondary (XII)** | Lisieux Matric Hr. Sec. School, Coimbatore | 2022 | 68.0% |
-| **Secondary (X)** | Lisieux Matric Hr. Sec. School, Coimbatore | 2020 | 77.0% |
+| **B.Tech — Artificial Intelligence & Data Science** | Karunya Institute of Technology and Sciences | 2022–2026 | Deep Learning, NLP, Full-Stack Systems &amp; AIoT |
+| **Higher Secondary &amp; Secondary (XII / X)** | Lisieux Matric Hr. Sec. School, Coimbatore | 2020–2022 | Computer Science &amp; Mathematics |
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 

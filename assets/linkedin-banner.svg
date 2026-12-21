@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1584 396" width="1584" height="396" role="img" aria-label="Keba Daniel J — Full-Stack, Applied AI & Enterprise MarTech Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0A1220"/>
+    </linearGradient>
+
+    <radialGradient id="glowBlue" cx="76%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#70A5FD" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#70A5FD" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowTeal" cx="30%" cy="68%" r="42%">
+      <stop offset="0%" stop-color="#38BDAE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDAE" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="topBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDAE" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#38BDAE" stop-opacity="0.8"/>
+      <stop offset="75%" stop-color="#70A5FD" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#BF91F3" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDAE" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#70A5FD" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#BF91F3" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#334155" opacity="0.48"/>
+    </pattern>
+
+    <style>
+      .sans {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+      }
+    </style>
+  </defs>
+
+  <!-- Base Dark Canvas -->
+  <rect x="0" y="0" width="1584" height="396" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1584" height="396" fill="url(#dotGrid)"/>
+  <rect x="0" y="0" width="1584" height="396" fill="url(#glowBlue)"/>
+  <rect x="0" y="0" width="1584" height="396" fill="url(#glowTeal)"/>
+
+  <!-- Top Accent Line -->
+  <rect x="0" y="0" width="1584" height="3" fill="url(#topBeam)"/>
+
+  <!-- Subtle Background Telemetry Waveform (Safe behind/around avatar zone) -->
+  <path d="M 32 145 L 118 145 L 136 112 L 154 182 L 172 90 L 190 198 L 208 134 L 228 145 L 365 145"
+        fill="none" stroke="url(#waveGrad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+
+  <!-- Top-Left Status Eyebrow (Well above desktop/mobile avatar) -->
+  <circle cx="62" cy="48" r="5" fill="#38BDAE"/>
+  <circle cx="62" cy="48" r="11" fill="none" stroke="#38BDAE" stroke-width="1.4" opacity="0.45"/>
+  <text x="84" y="53" class="mono" font-size="14" font-weight="700" fill="#38BDAE" letter-spacing="2.2">
+    @KEBADAN-2704
+  </text>
+
+  <!-- RIGHT-ALIGNED CONTENT ZONE (x: 416 .. 1532 — 100% clear of Profile Photo) -->
+  <!-- Eyebrow Credentials Strip -->
+  <rect x="416" y="34" width="1116" height="34" rx="8" fill="#0B1322" fill-opacity="0.9" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="436" y="56" class="mono" font-size="13.5" font-weight="700" fill="#70A5FD" letter-spacing="1.6">
+    ASSOCIATE ENGINEER @ VERTICURL (WPP)   ·   3X ADOBE CERTIFIED   ·   2X PATENT-FILED AIOT
+  </text>
+
+  <!-- Main Value Proposition Headline -->
+  <text x="416" y="120" class="sans" font-size="37" font-weight="800" fill="#F8FAFC" letter-spacing="-0.6">
+    Engineering Production AI, Full-Stack &amp; Enterprise MarTech
+  </text>
+
+  <!-- Tech Stack Subhead -->
+  <text x="418" y="156" class="mono" font-size="15.2" font-weight="500" fill="#CBD5E1" letter-spacing="0.2">
+    TypeScript · React · Next.js · React Native · Python · FastAPI · RAG · Marketo · Workfront Fusion
+  </text>
+
+  <!-- 4 Architectural Pillar Cards (x: 416 .. 1532, y: 188 .. 308) -->
+  <!-- Card 1 -->
+  <rect x="416" y="188" width="264" height="118" rx="12" fill="#0E1729" fill-opacity="0.92" stroke="#243247" stroke-width="1.3"/>
+  <rect x="416" y="188" width="264" height="4" rx="2" fill="#70A5FD"/>
+  <text x="436" y="220" class="mono" font-size="12.5" font-weight="700" fill="#70A5FD" letter-spacing="1.5">01 · APPLIED AI &amp; RAG</text>
+  <text x="436" y="252" class="sans" font-size="18.5" font-weight="700" fill="#F8FAFC">LLMs, Agents &amp; ML</text>
+  <text x="436" y="280" class="mono" font-size="13" fill="#94A3B8">PyTorch · ChromaDB · MLflow</text>
+
+  <!-- Card 2 -->
+  <rect x="700" y="188" width="264" height="118" rx="12" fill="#0E1729" fill-opacity="0.92" stroke="#243247" stroke-width="1.3"/>
+  <rect x="700" y="188" width="264" height="4" rx="2" fill="#38BDAE"/>
+  <text x="720" y="220" class="mono" font-size="12.5" font-weight="700" fill="#38BDAE" letter-spacing="1.5">02 · FULL-STACK &amp; MOBILE</text>
+  <text x="720" y="252" class="sans" font-size="18.5" font-weight="700" fill="#F8FAFC">Web &amp; Cross-Platform</text>
+  <text x="720" y="280" class="mono" font-size="13" fill="#94A3B8">Next.js · FastAPI · PostgreSQL</text>
+
+  <!-- Card 3 -->
+  <rect x="984" y="188" width="264" height="118" rx="12" fill="#0E1729" fill-opacity="0.92" stroke="#243247" stroke-width="1.3"/>
+  <rect x="984" y="188" width="264" height="4" rx="2" fill="#BF91F3"/>
+  <text x="1004" y="220" class="mono" font-size="12.5" font-weight="700" fill="#BF91F3" letter-spacing="1.5">03 · ADOBE MARTECH</text>
+  <text x="1004" y="252" class="sans" font-size="18.5" font-weight="700" fill="#F8FAFC">3x Official Certified</text>
+  <text x="1004" y="280" class="mono" font-size="13" fill="#94A3B8">Marketo · Workfront · Fusion</text>
+
+  <!-- Card 4 -->
+  <rect x="1268" y="188" width="264" height="118" rx="12" fill="#0E1729" fill-opacity="0.92" stroke="#243247" stroke-width="1.3"/>
+  <rect x="1268" y="188" width="264" height="4" rx="2" fill="#D36B4D"/>
+  <text x="1288" y="220" class="mono" font-size="12.5" font-weight="700" fill="#D36B4D" letter-spacing="1.5">04 · PATENTS &amp; AIOT</text>
+  <text x="1288" y="252" class="sans" font-size="18.5" font-weight="700" fill="#F8FAFC">Edge Hardware &amp; IP</text>
+  <text x="1288" y="280" class="mono" font-size="13" fill="#94A3B8">ESP32 · SentinelX · SensaStim</text>
+
+  <!-- Bottom CTA Bar (Safe in x: 416 .. 1532) -->
+  <rect x="416" y="328" width="1116" height="42" rx="9" fill="#0B1322" fill-opacity="0.94" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="438" cy="349" r="4" fill="#38BDAE"/>
+  <text x="454" y="354" class="mono" font-size="14" font-weight="600" fill="#E2E8F0">
+    PORTFOLIO: <tspan fill="#38BDAE">keba-2704.vercel.app</tspan>     ·     GITHUB: <tspan fill="#70A5FD">github.com/Kebadan-2704</tspan>     ·     EMAIL: <tspan fill="#CBD5E1">kebadan2004@gmail.com</tspan>
+  </text>
+</svg>
