@@ -256,14 +256,31 @@ class KebaDanielJ:
 | 🏛️ **Patent Pending** | **Smart Agro Dual-Mode Cooling System** | AI + IoT + Peltier thermoelectric cooling · 2025 |
 | 🏛️ **Patent Ongoing** | **SensaStim TENS Neuro-Assist** | IoT neuro-assist wearable concept · 2025 |
 | 📄 **IEEE Submission** | **Plant Disease Detection via ML** | CNN-based leaf image classification · Submitted 2025 |
-| 🏆 **Hackathon** | **Smart India Hackathon (SIH 2025)** | Team submission evaluator · 2025 |
+| 🏆 **Hackathon** | **Smart India Hackathon (SIH 2025)** | Institutional submission evaluator · 2025 |
 | 🤖 **Intensive** | **Kaggle 5-Day AI Agents Intensive** | Completed with Google ADK capstone · 2025 |
 | ⚡ **Hackathon** | **Gen AI Exchange & HACKNITE'25** | Google Cloud × Hack2skill · Space Habitat Bot · 2025 |
-| ☁️ **Cloud & AI** | **Oracle Cloud Infrastructure (OCI) AI Foundations Associate** | Oracle Certified · 2025 |
-| ☁️ **Cloud** | **AWS Basics & Google Cloud Foundations** | AWS (2025) · NPTEL / Google Cloud (2024) |
-| 🌐 **Networking & IoT** | **Computer Networks & IoT Certifications** | SWAYAM-NPTEL · 2025 |
-| 🐍 **Foundations** | **Python & C++ Certification** | Kaggle · 2023 |
+| 🎯 **Adobe Certified** | **Marketo Engage Expert · Workfront Core & Fusion Developer** | 3x Official Adobe Credentials · Oct–Nov 2026 |
+| ☁️ **Oracle Cloud** | **OCI AI Foundations · OCI Foundations · Data Platform** | 3x Oracle Certified Foundations Associate · 2025 |
+| ☁️ **AWS & Azure** | **Microservices & CI/CD · DevOps on AWS · ML Solutions · Cloud Concepts** | AWS Academy (Credly) · AWS T&C · Microsoft Learn · 2025 |
+| 🍃 **MongoDB & Data** | **RAG with MongoDB · AI Agents · Node.js Path · Data Analytics** | MongoDB (2024–2025) · Cisco Networking Academy (2024) |
+| 🧠 **Deep Learning & ML** | **Implementing Deep Learning · Predictive ML · TensorFlow & Keras** | Infosys Springboard · Great Learning · 2024–2025 |
+| 🌐 **Networking, IoT & Code** | **Computer Networks · IoT · Pandas · Python · C Programming** | SWAYAM-NPTEL · Kaggle · Simplilearn · Cisco · 2022–2025 |
 | 🤝 **Leadership** | **Department Spiritual Coordinator** | ATOM · Karunya Institute · 2025–May 2026 |
+
+<details>
+<summary><b>📜 Full Verified Credential Links (Adobe · Credly · Microsoft · Great Learning)</b></summary>
+<br/>
+
+- **Adobe Certified Expert — Adobe Marketo Engage Business Practitioner** (`Nov 2026 – Nov 2028`) · [Verify ↗](https://certification.adobe.com/credential/verify/b16b5ea1-e265-11f1-bdd6-42010a400002)
+- **Adobe Certified Professional — Adobe Workfront Core Developer** (`Nov 2026 – Nov 2028`) · [Verify ↗](https://certification.adobe.com/credential/verify/92ffb909-e187-11f1-bdd6-42010a400002)
+- **Adobe Certified Professional — Adobe Workfront Fusion Developer** (`Oct 2026 – Oct 2028`) · [Verify ↗](https://certification.adobe.com/credential/verify/f3fd064f-d6ff-11f1-bdd6-42010a400002)
+- **AWS Academy Graduate — Microservices & CI/CD Pipeline Builder** (`Apr 2025`) · [Credly Badge ↗](https://www.credly.com/go/cHgAhAZy)
+- **Microsoft Learn — Introduction to Cloud Infrastructure: Describe Cloud Concepts** (`Nov 2025`) · [Verify ↗](https://learn.microsoft.com/en-us/users/kebadaniel-7410/achievements/print/kclqlmab)
+- **MongoDB — RAG with MongoDB** (`MDB931wtvm5g8`), **AI Agents with MongoDB** (`MDBl9k6j6n5ue`), & **Node.js Developer Path** (`MDBapurbzd70w`)
+- **Great Learning — Introduction to TensorFlow and Keras** (`Apr 2025`) · [Verify ↗](https://www.mygreatlearning.com/certificate/CJKTZKIN)
+- **Infosys Springboard — Implementing Deep Learning** (`Apr 2025`) & **Predictive Models with ML & Python** (`Oct 2024`) · [Verify ↗](https://verify.onwingspan.com)
+
+</details>
 
 <br/>
 
